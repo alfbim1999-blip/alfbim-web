@@ -16,6 +16,8 @@ MOTIVOS = {
     "sanitarias": '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 20h30a8 8 0 0 1 8 8v30"/><path d="M6 28h26a4 4 0 0 1 4 4v26"/><path d="M14 16v16M28 16v16M38 40h10M38 50h10"/><path d="M54 8s5 6 5 9a5 5 0 0 1-10 0c0-3 5-9 5-9Z"/></svg>',
     # diagrama unifilar: barra, interruptores y circuitos
     "electricas": '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M32 4v12M12 16h40M12 16v10M26 16v10M40 16v10M52 16v10"/><path d="M12 26l4 8M26 26l4 8M40 26l4 8M52 26l4 8"/><path d="M12 36v22M26 36v22M40 36v22M52 36v22"/><circle cx="32" cy="4" r="2" fill="currentColor"/></svg>',
+    # vía con su cuneta, alcantarilla y lluvia
+    "vias": '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 44h56M10 52h44"/><path d="M22 44l-6 8M42 44l6 8"/><path d="M30 47h4M30 50h4"/><path d="M18 30l4-4 6 4 8-8 8 6 6-4"/><path d="M14 10l-2 6M24 8l-2 6M34 10l-2 6M44 8l-2 6"/></svg>',
     # cronograma: barras de Gantt y ruta crítica
     "obra": '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8v50h52"/><rect x="10" y="14" width="18" height="6" rx="1"/><rect x="22" y="25" width="22" height="6" rx="1" fill="currentColor" fill-opacity=".25"/><rect x="34" y="36" width="14" height="6" rx="1"/><rect x="44" y="47" width="12" height="6" rx="1" fill="currentColor" fill-opacity=".25"/><path d="M28 17h0M28 20v5M44 31v5M48 42v5"/></svg>',
 }
@@ -68,7 +70,9 @@ def construir(g):
              "dotacionalf": "Dotación", "saneamientoruralalf": "Saneamiento rural", "electricasalf": "IIEE en Revit",
              "maximademandaalf": "Máxima demanda", "plantilla-excel-iiee": "Excel IIEE", "presupuestoalf": "Presupuesto",
              "cronogramaalf": "Cronograma", "valorizacionesalf": "Valorizaciones", "plazosalf": "Plazos",
-             "informemensualalf": "Informe mensual", "simulacion4dalf": "Simulación 4D"}
+             "informemensualalf": "Informe mensual", "simulacion4dalf": "Simulación 4D",
+             "liquidacionalf": "Liquidación", "cuadernovozalf": "Cuaderno por voz", "s10aexcelalf": "S10 a Excel",
+             "hidrologiavialalf": "Hidrología vial", "pavimentosalf": "Pavimentos", "navesalf": "Naves metálicas"}
     filas = []
     for ln in CFG["lineas"]:
         ids = [k for k, p in P.items() if p["linea"] == ln["id"]]
@@ -79,7 +83,7 @@ def construir(g):
   <div class="wrap home-grid">
     <div>
       <h1>Software para la ingeniería civil</h1>
-      <p class="lede">{total} programas para Revit, el expediente técnico y la obra, hechos con la norma peruana: estructuras, instalaciones sanitarias y eléctricas, costos y gestión de obra.</p>
+      <p class="lede">{total} programas para Revit, el expediente técnico y la obra, hechos con la norma peruana: estructuras, instalaciones sanitarias y eléctricas, vías, costos y gestión de obra.</p>
       <p class="price-line">Desde <b>{soles(min(P[k]['precio']['mensual'] for k in pagos))}</b> al mes. Pruébalos gratis antes de pagar.</p>
       <div class="cta">
         <a class="btn btn-primary" href="#productos">Ver los programas</a>

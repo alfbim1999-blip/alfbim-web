@@ -23,7 +23,7 @@
   {
    "id": "estructuras",
    "nombre": "Estructuras y BIM",
-   "desc": "Acero, metrados, láminas, memoria de cálculo, Revit ↔ ETABS y revisión BIM.",
+   "desc": "Acero, metrados, láminas, memoria de cálculo, Revit ↔ ETABS, naves metálicas y revisión BIM.",
    "corto": "Acero, metrados, ETABS y revisión BIM"
   },
   {
@@ -39,9 +39,15 @@
    "corto": "Cargas, circuitos y pozo a tierra"
   },
   {
+   "id": "vias",
+   "nombre": "Vías y transportes",
+   "desc": "Hidrología y drenaje con el Manual del MTC y diseño de pavimentos para carreteras, caminos vecinales y vías urbanas.",
+   "corto": "Drenaje y pavimentos"
+  },
+  {
    "id": "obra",
    "nombre": "Costos y gestión de obra",
-   "desc": "Presupuesto, cronograma, valorizaciones, plazos, informe mensual y simulación 4D.",
+   "desc": "Presupuesto, S10 a Excel, cronograma, valorizaciones, plazos, cuaderno por voz, informe mensual, liquidación y simulación 4D.",
    "corto": "Presupuesto, cronograma y plazos"
   }
  ],
@@ -279,6 +285,36 @@
      ]
     ]
    }
+  },
+  "navesalf": {
+   "nombre": "NavesALF",
+   "linea": "estructuras",
+   "estado": "disponible",
+   "tipo": "escritorio",
+   "corto": "Coberturas y naves metálicas con la E.090",
+   "resumen": "Análisis y diseño de losas deportivas techadas, coliseos, mercados y naves industriales con las normas E.020, E.030 y E.090: tijerales, correas, arriostres, placas y pernos, con memoria, planos y metrados.",
+   "chips": [
+    "Tijerales y pórticos",
+    "Viento y sismo",
+    "E.090 y AISI S100",
+    "Perfiles optimizados",
+    "Memoria y planos"
+   ],
+   "meta": "Windows 10 / 11 · gratis con marca de agua",
+   "precio": {
+    "mensual": 25,
+    "anual": 179
+   },
+   "instalador": {
+    "archivo": "NavesALF_1.0.0_Setup.exe",
+    "version": "1.0.0",
+    "bytes": 84759765,
+    "sha": "F57969C0C61022A1F80A3A3B3D0D58D1FD3E5740A263C8D3FFEE86249EFB2B25",
+    "en_release": false
+   },
+   "manual": "tutoriales/Manual_NavesALF_1.0.pdf",
+   "grupo_precio": "escritorio",
+   "lamina": "WEB-29"
   },
   "planosalf": {
    "nombre": "PlanosALF",
@@ -603,13 +639,13 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "PresupuestoALF_1.1.3_Setup.exe",
-    "version": "1.1.3",
-    "bytes": 58624945,
-    "sha": "E27665A3B5D649D0E62C64C49015972C72B63B01B64AA65C11DEB48D48D63B94",
-    "en_release": true
+    "archivo": "PresupuestoALF_1.3.0_Setup.exe",
+    "version": "1.3.0",
+    "bytes": 60269041,
+    "sha": "2D8CBEDC4964416B7A78792E6C2B171BCCB3D7F8CDE7158C963C851CBFB55936",
+    "en_release": false
    },
-   "manual": "tutoriales/Manual_PresupuestoALF_1.1.pdf",
+   "manual": "tutoriales/Manual_PresupuestoALF_1.3.pdf",
    "grupo_precio": "escritorio"
   },
   "cronogramaalf": {
@@ -663,13 +699,13 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "ValorizacionesALF_1.2.2_Setup.exe",
-    "version": "1.2.2",
-    "bytes": 73716587,
-    "sha": "9B43E09FB274844951CB8C5AC193426267E762576378078424B9C0356C7E4C62",
-    "en_release": true
+    "archivo": "ValorizacionesALF_1.3.0_Setup.exe",
+    "version": "1.3.0",
+    "bytes": 73811247,
+    "sha": "A9FB0F057799704EFA35ED4217C39240AAE8B352227E0CE1127FE1DB6766F124",
+    "en_release": false
    },
-   "manual": "tutoriales/Manual_ValorizacionesALF_1.2.pdf",
+   "manual": "tutoriales/Manual_ValorizacionesALF_1.3.pdf",
    "grupo_precio": "escritorio"
   },
   "plazosalf": {
@@ -788,6 +824,156 @@
      ]
     ]
    }
+  },
+  "liquidacionalf": {
+   "nombre": "LiquidacionALF",
+   "linea": "obra",
+   "estado": "disponible",
+   "tipo": "escritorio",
+   "corto": "Liquidación de contratos de obra (Ley 32069)",
+   "resumen": "Liquidación del contrato de obra con la Ley 32069: reajustes con el K definitivo, adelantos, penalidad por mora, mayores gastos generales, intereses legales y el calendario del art. 215, con expediente en Word, PDF y Excel.",
+   "chips": [
+    "K definitivo",
+    "Penalidad por mora",
+    "Intereses legales",
+    "Calendario art. 215",
+    "Expediente Word y PDF"
+   ],
+   "meta": "Windows 10 / 11 · gratis con marca de agua",
+   "precio": {
+    "mensual": 25,
+    "anual": 179
+   },
+   "instalador": {
+    "archivo": "LiquidacionALF_1.0.0_Setup.exe",
+    "version": "1.0.0",
+    "bytes": 75460220,
+    "sha": "AC8A7DD09920DB7D663F9195E719A058F9979B9BE31F90BAF54185BE98200E90",
+    "en_release": false
+   },
+   "manual": "tutoriales/Manual_LiquidacionALF_1.0.pdf",
+   "grupo_precio": "escritorio",
+   "lamina": "WEB-24"
+  },
+  "cuadernovozalf": {
+   "nombre": "CuadernoVozALF",
+   "linea": "obra",
+   "estado": "disponible",
+   "tipo": "escritorio",
+   "corto": "El cuaderno de obra por voz, sin internet",
+   "resumen": "Dicta en la obra y prepara el borrador del asiento, el parte diario y el panel fotográfico sin internet, con alertas de plazos. Pasa los datos a PlazosALF e InformeMensualALF.",
+   "chips": [
+    "Voz a texto sin internet",
+    "Borradores de asientos",
+    "Parte diario",
+    "Panel fotográfico",
+    "Alertas de plazos"
+   ],
+   "meta": "Windows 10 / 11 · gratis con marca de agua",
+   "precio": {
+    "mensual": 25,
+    "anual": 179
+   },
+   "instalador": {
+    "archivo": "CuadernoVozALF_0.1.0_Setup.exe",
+    "version": "0.1.0",
+    "bytes": 115947099,
+    "sha": "2FDF35CE13EC40F7C77F366F54DB85C93C6B9248606E1B4D04AB873D36AA23D1",
+    "en_release": false
+   },
+   "manual": "tutoriales/Manual_CuadernoVozALF_0.1.pdf",
+   "grupo_precio": "escritorio",
+   "lamina": "WEB-25"
+  },
+  "s10aexcelalf": {
+   "nombre": "S10aExcelALF",
+   "linea": "obra",
+   "estado": "disponible",
+   "tipo": "escritorio",
+   "corto": "Del PDF del S10 a Excel con fórmulas",
+   "resumen": "Lee los reportes del S10 en PDF, incluso escaneados, y arma un Excel con fórmulas vivas cuadrado al céntimo: presupuesto, APU, insumos y fórmula polinómica, con control de lectura y comparación de presupuestos.",
+   "chips": [
+    "PDF del S10",
+    "OCR sin internet",
+    "APU con fórmulas",
+    "Control al céntimo",
+    "Comparar presupuestos"
+   ],
+   "meta": "Windows 10 / 11 · gratis con marca de agua",
+   "precio": {
+    "mensual": 12,
+    "anual": 79
+   },
+   "instalador": {
+    "archivo": "S10aExcelALF_1.0.0_Setup.exe",
+    "version": "1.0.0",
+    "bytes": 110367665,
+    "sha": "511BFDCB10E40971AF6976795DF4456C3E56A8DDFFB5CED65A278A94BF054273",
+    "en_release": false
+   },
+   "manual": "tutoriales/Manual_S10aExcelALF_1.0.pdf",
+   "grupo_precio": "calculadora",
+   "lamina": "WEB-26"
+  },
+  "hidrologiavialalf": {
+   "nombre": "HidrologiaVialALF",
+   "linea": "vias",
+   "estado": "disponible",
+   "tipo": "escritorio",
+   "corto": "Hidrología y drenaje para carreteras",
+   "resumen": "Estudio de hidrología y drenaje con el Manual del MTC: lluvia del SENAMHI, curvas IDF, cuencas automáticas, caudales, cunetas, alcantarillas y badenes, con memoria, Excel, metrados y planos.",
+   "chips": [
+    "Curvas IDF",
+    "Cuencas automáticas",
+    "Caudales",
+    "Alcantarillas FHWA",
+    "Metrados"
+   ],
+   "meta": "Windows 10 / 11 · gratis con marca de agua",
+   "precio": {
+    "mensual": 25,
+    "anual": 179
+   },
+   "instalador": {
+    "archivo": "HidrologiaVialALF_1.1.0_Setup.exe",
+    "version": "1.1.0",
+    "bytes": 85498144,
+    "sha": "36E2B2208A0A16C904DEAF11C098A57CB9B2A6759597891A60DAB788F81D6019",
+    "en_release": false
+   },
+   "manual": "tutoriales/Manual_HidrologiaVialALF_1.1.pdf",
+   "grupo_precio": "escritorio",
+   "lamina": "WEB-27"
+  },
+  "pavimentosalf": {
+   "nombre": "PavimentosALF",
+   "linea": "vias",
+   "estado": "disponible",
+   "tipo": "escritorio",
+   "corto": "Diseño de pavimentos con el MTC y AASHTO 93",
+   "resumen": "Diseño de pavimentos para carreteras, caminos vecinales y vías urbanas: tráfico, CBR por sector, alternativas del afirmado al rígido y comparación en valor presente, con memoria, Excel y planos.",
+   "chips": [
+    "Ejes equivalentes",
+    "CBR por sector",
+    "Flexible y rígido",
+    "Valor presente",
+    "Planos DXF"
+   ],
+   "meta": "Windows 10 / 11 · gratis con marca de agua",
+   "precio": {
+    "mensual": 25,
+    "anual": 179
+   },
+   "instalador": {
+    "archivo": "PavimentosALF_1.0.0_Setup.exe",
+    "version": "1.0.0",
+    "bytes": 64983508,
+    "sha": "CCFB658307EF8AC2ACC08BB4C1E18DF9C3CDB00297DA581CA691D11769E2EB0F",
+    "en_release": false
+   },
+   "manual": "tutoriales/Manual_PavimentosALF_1.0.pdf",
+   "grupo_precio": "escritorio",
+   "lamina": "WEB-28"
   }
  },
  "packs": {
@@ -821,7 +1007,7 @@
  },
  "precios_lanzamiento": {
   "fecha": "2026-11-15",
-  "nota": "Precios de lanzamiento aprobados el 15-nov-2026 (reemplazan a todos los anteriores; ya no hay plan de 3 meses ni primer mes a mitad de precio). Revit (AceroALF, MetradosALF, ElectricasALF, SanitariasALF, CadRevitALF, EtabsRevitALF, CheckerALF, Simulacion4DALF): S/ 25 al mes, S/ 119 por 6 meses, S/ 199 al año; prueba gratis de 14 días. Escritorio (PresupuestoALF, CronogramaALF, ValorizacionesALF, PlazosALF, InformeMensualALF, MemoriaEstructuralALF, SaneamientoRuralALF): S/ 25 al mes, S/ 179 al año; versión gratuita con marca de agua. Calculadoras (MaximaDemandaALF, DotacionALF, RedesInterioresALF): S/ 12 al mes, S/ 79 al año. Pack Obra S/ 349 al año. Pack ALF_BIM S/ 599 al año. PlanosALF y las 2 plantillas Excel: gratis.",
+  "nota": "Precios de lanzamiento aprobados el 15-nov-2026 (reemplazan a todos los anteriores; ya no hay plan de 3 meses ni primer mes a mitad de precio). Revit (AceroALF, MetradosALF, ElectricasALF, SanitariasALF, CadRevitALF, EtabsRevitALF, CheckerALF, Simulacion4DALF): S/ 25 al mes, S/ 119 por 6 meses, S/ 199 al año; prueba gratis de 14 días. Escritorio (PresupuestoALF, CronogramaALF, ValorizacionesALF, PlazosALF, InformeMensualALF, MemoriaEstructuralALF, SaneamientoRuralALF): S/ 25 al mes, S/ 179 al año; versión gratuita con marca de agua. Calculadoras (MaximaDemandaALF, DotacionALF, RedesInterioresALF): S/ 12 al mes, S/ 79 al año. Pack Obra S/ 349 al año. Pack ALF_BIM S/ 599 al año. PlanosALF y las 2 plantillas Excel: gratis. Programas nuevos (1-dic-2026): LiquidacionALF, CuadernoVozALF, HidrologiaVialALF, PavimentosALF y NavesALF en el nivel Escritorio; S10aExcelALF en el nivel Calculadoras.",
   "grupos": {
    "revit": {
     "mensual": 25,
