@@ -306,10 +306,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "NavesALF_1.0.0_Setup.exe",
-    "version": "1.0.0",
-    "bytes": 84759765,
-    "sha": "F57969C0C61022A1F80A3A3B3D0D58D1FD3E5740A263C8D3FFEE86249EFB2B25",
+    "archivo": "NavesALF_1.0.1_Setup.exe",
+    "version": "1.0.1",
+    "bytes": 86327753,
+    "sha": "C904093EA3C0D0217C0CBF0A576B7C0F3C5A72DE0A003A695D50EB221776F443",
     "en_release": false
    },
    "manual": "tutoriales/Manual_NavesALF_1.0.pdf",
