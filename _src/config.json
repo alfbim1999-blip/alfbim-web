@@ -139,11 +139,11 @@
     "anual": 199
    },
    "instalador": {
-    "archivo": "CadRevitALF_1.0.12_Setup.exe",
-    "version": "1.0.12",
-    "bytes": 6093326,
-    "sha": "164348B15EAB6307BB5B94CA7607F4805F4C1534C443935FB66BEE0018939FF9",
-    "en_release": true
+    "archivo": "CadRevitALF_1.0.14_Setup.exe",
+    "version": "1.0.14",
+    "bytes": 6104141,
+    "sha": "88616B26D80A9771C377B1AB94E757F22488F30A5C7A2411FE8DF994650D593C",
+    "en_release": false
    },
    "manual": "tutoriales/Manual_CadRevitALF_1.0.pdf",
    "grupo_precio": "revit",
@@ -228,11 +228,11 @@
    "corto": "Memoria E.030 desde ETABS",
    "resumen": "Se conecta a ETABS, verifica la E.030 (derivas, cortante mínimo, irregularidades) y genera la memoria en Word.",
    "instalador": {
-    "archivo": "MemoriaEstructuralALF_1.2.1_Setup.exe",
-    "version": "1.2.1",
-    "bytes": 66498831,
-    "sha": "9A09B60E27684DADDC88174920584387E4EB0E13ABB75748E27FA3DEB02290BF",
-    "en_release": true
+    "archivo": "MemoriaEstructuralALF_1.2.2_Setup.exe",
+    "version": "1.2.2",
+    "bytes": 68166836,
+    "sha": "D6C2029AB9AB173D0D1AB590E327E0588E023A7BC8A47C20A2D0A86AC1352E95",
+    "en_release": false
    },
    "precio": {
     "mensual": 25,
@@ -392,11 +392,11 @@
    ],
    "meta": "Revit 2023–2027 · pyRevit · gratis",
    "instalador": {
-    "archivo": "PlanosALF_1.3.2_Setup.exe",
-    "version": "1.3.2",
-    "bytes": 3031610,
-    "sha": "BD65A6CF0401E552E560A6E8335C9FB33F276E71525EDB3A01D336BB7E526191",
-    "en_release": true
+    "archivo": "PlanosALF_1.3.4_Setup.exe",
+    "version": "1.3.4",
+    "bytes": 3038253,
+    "sha": "E90E9C04E37A3956FE08652A9E6F0BD085DB19DCFA054EBE9F64993A2CBA9E9C",
+    "en_release": false
    },
    "manual": "tutoriales/Manual_PlanosALF_1.0.pdf",
    "instalador_manual": {
@@ -598,11 +598,11 @@
     "anual": 199
    },
    "instalador": {
-    "archivo": "ElectricasALF_1.0.7_Setup.exe",
-    "version": "1.0.7",
-    "bytes": 2981156,
-    "sha": "70FECE070D900356B3A4D3F6054861B89A1E1DCF60A91BEF7737DEA74036C03E",
-    "en_release": true
+    "archivo": "ElectricasALF_1.0.9_Setup.exe",
+    "version": "1.0.9",
+    "bytes": 2997031,
+    "sha": "3758052FE3282C5F12ACA2AD664D04E63CE847973F70708CD2D3B66F48FBF175",
+    "en_release": false
    },
    "manual": "tutoriales/Manual_ElectricasALF_1.0.pdf",
    "grupo_precio": "revit",
@@ -699,10 +699,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "PresupuestoALF_1.3.0_Setup.exe",
-    "version": "1.3.0",
-    "bytes": 60269041,
-    "sha": "2D8CBEDC4964416B7A78792E6C2B171BCCB3D7F8CDE7158C963C851CBFB55936",
+    "archivo": "PresupuestoALF_1.3.1_Setup.exe",
+    "version": "1.3.1",
+    "bytes": 60267338,
+    "sha": "449AE461A69EA24E328DE35261C2F76BADE0BFCFA944836D0A68C2B8ADF9DE13",
     "en_release": false
    },
    "manual": "tutoriales/Manual_PresupuestoALF_1.3.pdf",
@@ -728,11 +728,11 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "CronogramaALF_1.2.1_Setup.exe",
-    "version": "1.2.1",
-    "bytes": 72298905,
-    "sha": "EDEB2C893EAA1FC59E6829C898509BD53B8926C331CCC6B8F6D0AE656ACADF73",
-    "en_release": true
+    "archivo": "CronogramaALF_1.2.2_Setup.exe",
+    "version": "1.2.2",
+    "bytes": 73921518,
+    "sha": "5A5C421611A38CC27DC3E9BC0785A02A6DB8AAE634643626D3E8F464DA28727F",
+    "en_release": false
    },
    "manual": "tutoriales/Manual_CronogramaALF_1.2.pdf",
    "grupo_precio": "escritorio"
@@ -759,10 +759,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "ValorizacionesALF_1.3.0_Setup.exe",
-    "version": "1.3.0",
-    "bytes": 73811247,
-    "sha": "A9FB0F057799704EFA35ED4217C39240AAE8B352227E0CE1127FE1DB6766F124",
+    "archivo": "ValorizacionesALF_1.3.1_Setup.exe",
+    "version": "1.3.1",
+    "bytes": 75363417,
+    "sha": "594913ADB35F422EA89052A2384725F9E8409B963998B3E5148F606A9DF76EAE",
     "en_release": false
    },
    "manual": "tutoriales/Manual_ValorizacionesALF_1.3.pdf",
