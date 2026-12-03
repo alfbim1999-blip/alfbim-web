@@ -75,11 +75,11 @@
     "anual": 199
    },
    "instalador": {
-    "archivo": "AceroALF_1.0.5_Setup.exe",
-    "version": "1.0.5",
-    "bytes": 3827505,
-    "sha": "43543D32EDB5AE9054DE462EB5BD470D6366A5353D391294C60A34570540C5C7",
-    "en_release": true
+    "archivo": "AceroALF_1.0.6_Setup.exe",
+    "version": "1.0.6",
+    "bytes": 4210124,
+    "sha": "A4ECFC46997EB42713C775B79A75943CB908F25A42E4CFF5400299DDA86AED71",
+    "en_release": false
    },
    "manual": "tutoriales/Guia_de_Instalacion_AceroALF.pdf",
    "grupo_precio": "revit"
@@ -107,11 +107,11 @@
     "anual": 199
    },
    "instalador": {
-    "archivo": "MetradosALF_1.0.5_Setup.exe",
-    "version": "1.0.5",
-    "bytes": 3706705,
-    "sha": "A3E97F6CF11C560C8D27B311C26BD82C84BF4EDE6D0E3FFCD862A9DA0BD42FAD",
-    "en_release": true
+    "archivo": "MetradosALF_1.0.6_Setup.exe",
+    "version": "1.0.6",
+    "bytes": 4091610,
+    "sha": "426AD31DB984F22A54B7566DC39EE8BFB69484C20AE58CC9055B03B719584BDE",
+    "en_release": false
    },
    "manual": "tutoriales/Manual_MetradosALF_1.0.pdf",
    "grupo_precio": "revit"
@@ -139,10 +139,10 @@
     "anual": 199
    },
    "instalador": {
-    "archivo": "CadRevitALF_1.0.14_Setup.exe",
-    "version": "1.0.14",
-    "bytes": 6104141,
-    "sha": "88616B26D80A9771C377B1AB94E757F22488F30A5C7A2411FE8DF994650D593C",
+    "archivo": "CadRevitALF_1.0.15_Setup.exe",
+    "version": "1.0.15",
+    "bytes": 6488181,
+    "sha": "6DB708B7979B0C771DCBFEA388B3B890BD2A1B863B55BCB519D7A69B26F8A1FE",
     "en_release": false
    },
    "manual": "tutoriales/Manual_CadRevitALF_1.0.pdf",
@@ -199,11 +199,11 @@
    },
    "manual": "tutoriales/Manual_EtabsRevitALF_1.2.pdf",
    "instalador": {
-    "archivo": "EtabsRevitALF_1.2.4_Setup.exe",
-    "version": "1.2.4",
-    "bytes": 34827042,
-    "sha": "D0E9926DF521C15C248E82028DEB77E94609A4E7065AF0745A69CA89EAECBC21",
-    "en_release": true
+    "archivo": "EtabsRevitALF_1.2.5_Setup.exe",
+    "version": "1.2.5",
+    "bytes": 35278031,
+    "sha": "127917CA42693455A4DBFA6403457E0677265A381710E746299ABBAD12BF3709",
+    "en_release": false
    },
    "grupo_precio": "revit",
    "galeria": {
@@ -228,10 +228,10 @@
    "corto": "Memoria E.030 desde ETABS",
    "resumen": "Se conecta a ETABS, verifica la E.030 (derivas, cortante mínimo, irregularidades) y genera la memoria en Word.",
    "instalador": {
-    "archivo": "MemoriaEstructuralALF_1.2.2_Setup.exe",
-    "version": "1.2.2",
-    "bytes": 68166836,
-    "sha": "D6C2029AB9AB173D0D1AB590E327E0588E023A7BC8A47C20A2D0A86AC1352E95",
+    "archivo": "MemoriaEstructuralALF_1.2.3_Setup.exe",
+    "version": "1.2.3",
+    "bytes": 68779474,
+    "sha": "2888857F63B67D2D1FD742069E989D2AB4FCBE8B033C91FA70DC996ECA556BCD",
     "en_release": false
    },
    "precio": {
@@ -265,11 +265,11 @@
    },
    "manual": "tutoriales/Manual_CheckerALF_1.0.pdf",
    "instalador": {
-    "archivo": "CheckerALF_1.0.6_Setup.exe",
-    "version": "1.0.6",
-    "bytes": 106468804,
-    "sha": "474C289B3044E73474F47C70B502EFD8FDD21F723330EE8BAF4B053DCC1B0B81",
-    "en_release": true
+    "archivo": "CheckerALF_1.0.7_Setup.exe",
+    "version": "1.0.7",
+    "bytes": 108476120,
+    "sha": "F92033E09EBE13B4FC54C9C768FAE4BCA041EE04391D909D8E1E4F09B00D07C9",
+    "en_release": false
    },
    "grupo_precio": "revit",
    "galeria": {
@@ -306,10 +306,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "NavesALF_1.0.1_Setup.exe",
-    "version": "1.0.1",
-    "bytes": 86327753,
-    "sha": "C904093EA3C0D0217C0CBF0A576B7C0F3C5A72DE0A003A695D50EB221776F443",
+    "archivo": "NavesALF_1.0.2_Setup.exe",
+    "version": "1.0.2",
+    "bytes": 86722701,
+    "sha": "7B42F557EC0259069CB452494CC09C89BCFA465FF41135B703C30228C366A551",
     "en_release": false
    },
    "manual": "tutoriales/Manual_NavesALF_1.0.pdf",
@@ -336,10 +336,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "DesempenoSismicoALF_1.0.1_Setup.exe",
-    "version": "1.0.1",
-    "bytes": 87804962,
-    "sha": "89EAD4BC4D4141FA7D0A6FD271FBCFDDF2A8BD3B434F78D3F042E0828F50BC90",
+    "archivo": "DesempenoSismicoALF_1.0.2_Setup.exe",
+    "version": "1.0.2",
+    "bytes": 88149834,
+    "sha": "40143813D23A6A1D6743670C32135F41C4CCC50BAEC341981F0C0792A0D5CC2D",
     "en_release": false
    },
    "manual": "tutoriales/Manual_DesempenoSismicoALF_1.0.pdf",
@@ -366,10 +366,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "AisladoresALF_1.0.2_Setup.exe",
-    "version": "1.0.2",
-    "bytes": 94142650,
-    "sha": "79604E24E17D64E1D922C3AD7BB1886A9794ACDB6FFCE6F4C9A7117172CAD243",
+    "archivo": "AisladoresALF_1.0.3_Setup.exe",
+    "version": "1.0.3",
+    "bytes": 94689112,
+    "sha": "0D3CF57F018BDE5ED0A527E6A1C3C580CB937659A49A8BFFC9FFB1BDE01A08FE",
     "en_release": false
    },
    "manual": "tutoriales/Manual_AisladoresALF_1.0.pdf",
@@ -473,11 +473,11 @@
     "anual": 199
    },
    "instalador": {
-    "archivo": "SanitariasALF_1.0.6_Setup.exe",
-    "version": "1.0.6",
-    "bytes": 12666749,
-    "sha": "F653B08C51FBD423CB01F2039CA169C8BA370684D24F472CF0258554E14B52F8",
-    "en_release": true
+    "archivo": "SanitariasALF_1.0.7_Setup.exe",
+    "version": "1.0.7",
+    "bytes": 13052710,
+    "sha": "345FE205E461933F583821C65DF02DAE30DC8553B8EFEA3DC95B5A0F8B9D1D23",
+    "en_release": false
    },
    "manual": "tutoriales/Manual_SanitariasALF_1.0.pdf",
    "grupo_precio": "revit",
@@ -503,11 +503,11 @@
    "corto": "Redes de agua y desagüe con la IS.010",
    "resumen": "Hunter, Hazen-Williams, desagüe y ventilación tramo por tramo, con la memoria en Word y el Excel con fórmulas.",
    "instalador": {
-    "archivo": "RedesInterioresALF_1.0.4_Setup.exe",
-    "version": "1.0.4",
-    "bytes": 67341527,
-    "sha": "A0A619F761454B812FB8FE3E4CCB0DFF39282A8BABA1F4544677297A78014649",
-    "en_release": true
+    "archivo": "RedesInterioresALF_1.0.5_Setup.exe",
+    "version": "1.0.5",
+    "bytes": 69392410,
+    "sha": "67BB44AA12C1D91F814E5CF283C829974B63866DE5820414C501835DE823A982",
+    "en_release": false
    },
    "precio": {
     "mensual": 12,
@@ -536,11 +536,11 @@
     "anual": 79
    },
    "instalador": {
-    "archivo": "DotacionALF_1.0.3_Setup.exe",
-    "version": "1.0.3",
-    "bytes": 64732218,
-    "sha": "941624B9AA62751581AACAB9FC9DDC8E92A3CCAD2828B02B763E655486AC8DD5",
-    "en_release": true
+    "archivo": "DotacionALF_1.0.4_Setup.exe",
+    "version": "1.0.4",
+    "bytes": 66783529,
+    "sha": "0DBBBF3C9D646CD9768A5B081B320B96F66EE95DB448DA8F8F121944F14A69CC",
+    "en_release": false
    },
    "manual": "tutoriales/Manual_DotacionALF_1.0.pdf",
    "grupo_precio": "calculadora"
@@ -566,11 +566,11 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "SaneamientoRuralALF_1.0.2_Setup.exe",
-    "version": "1.0.2",
-    "bytes": 73128982,
-    "sha": "C8B71CBB7EE3F13195CBFEE6DC42CA62E82F94BED02315DE53FC473D1AE1BF65",
-    "en_release": true
+    "archivo": "SaneamientoRuralALF_1.0.3_Setup.exe",
+    "version": "1.0.3",
+    "bytes": 75177691,
+    "sha": "E69866219F99C3408086BD7F1D38A2A11C624485CC97102BA1B7718C61C00E03",
+    "en_release": false
    },
    "manual": "tutoriales/Manual_SaneamientoRuralALF_1.0.pdf",
    "grupo_precio": "escritorio"
@@ -598,10 +598,10 @@
     "anual": 199
    },
    "instalador": {
-    "archivo": "ElectricasALF_1.0.9_Setup.exe",
-    "version": "1.0.9",
-    "bytes": 2997031,
-    "sha": "3758052FE3282C5F12ACA2AD664D04E63CE847973F70708CD2D3B66F48FBF175",
+    "archivo": "ElectricasALF_1.0.11_Setup.exe",
+    "version": "1.0.11",
+    "bytes": 3380193,
+    "sha": "F617E098A059BC9519EAD52A74C50D8C28DA4A854FA4786379A7704BDDE161EB",
     "en_release": false
    },
    "manual": "tutoriales/Manual_ElectricasALF_1.0.pdf",
@@ -628,11 +628,11 @@
    "corto": "Máxima demanda y cuadro de cargas CNE-U",
    "resumen": "Cuadro de cargas, máxima demanda, alimentadores, interruptores y caída de tensión, con la memoria en Word.",
    "instalador": {
-    "archivo": "MaximaDemandaALF_1.0.5_Setup.exe",
-    "version": "1.0.5",
-    "bytes": 64746817,
-    "sha": "9461A39EA01E48D640DDA623E7D590390B8E9A4BD03EBF61E203E8933E5D5DB3",
-    "en_release": true
+    "archivo": "MaximaDemandaALF_1.0.6_Setup.exe",
+    "version": "1.0.6",
+    "bytes": 66770090,
+    "sha": "B6E5556C01F063454A0AE87A8C4EE0BFFBC9A8759471342DC2852C2E7AF24D96",
+    "en_release": false
    },
    "precio": {
     "mensual": 12,
@@ -699,10 +699,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "PresupuestoALF_1.3.1_Setup.exe",
-    "version": "1.3.1",
-    "bytes": 60267338,
-    "sha": "449AE461A69EA24E328DE35261C2F76BADE0BFCFA944836D0A68C2B8ADF9DE13",
+    "archivo": "PresupuestoALF_1.3.2_Setup.exe",
+    "version": "1.3.2",
+    "bytes": 60698798,
+    "sha": "D3DF4B7428A555AC58189C76728C2130F092AFB70BD92B789EAD2F51573D4C97",
     "en_release": false
    },
    "manual": "tutoriales/Manual_PresupuestoALF_1.3.pdf",
@@ -728,10 +728,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "CronogramaALF_1.2.2_Setup.exe",
-    "version": "1.2.2",
-    "bytes": 73921518,
-    "sha": "5A5C421611A38CC27DC3E9BC0785A02A6DB8AAE634643626D3E8F464DA28727F",
+    "archivo": "CronogramaALF_1.2.3_Setup.exe",
+    "version": "1.2.3",
+    "bytes": 74340896,
+    "sha": "E5F3CCF873BF07A412B48C1473FCFE4E5E17ECC3A1F93057499609583789DDF0",
     "en_release": false
    },
    "manual": "tutoriales/Manual_CronogramaALF_1.2.pdf",
@@ -759,10 +759,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "ValorizacionesALF_1.3.1_Setup.exe",
-    "version": "1.3.1",
-    "bytes": 75363417,
-    "sha": "594913ADB35F422EA89052A2384725F9E8409B963998B3E5148F606A9DF76EAE",
+    "archivo": "ValorizacionesALF_1.3.2_Setup.exe",
+    "version": "1.3.2",
+    "bytes": 75770252,
+    "sha": "C008ADD41DF81D18A5A80C432D2656AA9D9679D9E3CBE0C24362E4D48E90EFCD",
     "en_release": false
    },
    "manual": "tutoriales/Manual_ValorizacionesALF_1.3.pdf",
@@ -788,11 +788,11 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "PlazosALF_1.2.0_Setup.exe",
-    "version": "1.2.0",
-    "bytes": 50174218,
-    "sha": "AC610610B313AE03CA2488C3DFDFE74ABA85263EDFC928002875658F4577CE9A",
-    "en_release": true
+    "archivo": "PlazosALF_1.2.1_Setup.exe",
+    "version": "1.2.1",
+    "bytes": 52219199,
+    "sha": "E04AD67422D10EA36D71A916713EEF20483C8AF0D7D59C609B80D1F143933110",
+    "en_release": false
    },
    "manual": "tutoriales/Manual_PlazosALF_1.2.pdf",
    "grupo_precio": "escritorio"
@@ -817,11 +817,11 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "InformeMensualALF_1.1.1_Setup.exe",
-    "version": "1.1.1",
-    "bytes": 68142875,
-    "sha": "5EEBCA94814A036D7ADEB6ABCA7A8EE269F73ACA1E874E186221B05573638585",
-    "en_release": true
+    "archivo": "InformeMensualALF_1.1.2_Setup.exe",
+    "version": "1.1.2",
+    "bytes": 70160843,
+    "sha": "21F847FACD4124A5A3B80213D6559101A9E6D3ED7C672C4BFBD6626D2A3EA350",
+    "en_release": false
    },
    "manual": "tutoriales/Manual_InformeMensualALF_1.1.pdf",
    "grupo_precio": "escritorio"
@@ -850,11 +850,11 @@
    },
    "manual": "tutoriales/Manual_Simulacion4DALF_1.1.pdf",
    "instalador": {
-    "archivo": "Simulacion4DALF_1.1.2_Setup.exe",
-    "version": "1.1.2",
-    "bytes": 37969564,
-    "sha": "F67FAE35692D0ADE0DAF08C05A65996AF3F1863AAE61BCF20B632D74D53D7D0F",
-    "en_release": true
+    "archivo": "Simulacion4DALF_1.1.3_Setup.exe",
+    "version": "1.1.3",
+    "bytes": 38416966,
+    "sha": "6651B6EE660E6BED333281D7BA9D8971988A57BE78810952CBC1DC2FE00046E0",
+    "en_release": false
    },
    "grupo_precio": "revit",
    "galeria": {
@@ -905,10 +905,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "LiquidacionALF_1.0.0_Setup.exe",
-    "version": "1.0.0",
-    "bytes": 75460220,
-    "sha": "AC8A7DD09920DB7D663F9195E719A058F9979B9BE31F90BAF54185BE98200E90",
+    "archivo": "LiquidacionALF_1.0.1_Setup.exe",
+    "version": "1.0.1",
+    "bytes": 77614056,
+    "sha": "57C25A003B46AA73246B0220E66B8111A0E048F45AF3C94C7167FD19BBD9C1E7",
     "en_release": false
    },
    "manual": "tutoriales/Manual_LiquidacionALF_1.0.pdf",
@@ -935,10 +935,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "CuadernoVozALF_0.1.0_Setup.exe",
-    "version": "0.1.0",
-    "bytes": 115947099,
-    "sha": "2FDF35CE13EC40F7C77F366F54DB85C93C6B9248606E1B4D04AB873D36AA23D1",
+    "archivo": "CuadernoVozALF_0.1.1_Setup.exe",
+    "version": "0.1.1",
+    "bytes": 118183785,
+    "sha": "88C3C9B99E3CC15329F1739EAEFDFCC1177CF4EE4982EC997D4EA2353FD36078",
     "en_release": false
    },
    "manual": "tutoriales/Manual_CuadernoVozALF_0.1.pdf",
@@ -965,10 +965,10 @@
     "anual": 79
    },
    "instalador": {
-    "archivo": "S10aExcelALF_1.0.0_Setup.exe",
-    "version": "1.0.0",
-    "bytes": 110367665,
-    "sha": "511BFDCB10E40971AF6976795DF4456C3E56A8DDFFB5CED65A278A94BF054273",
+    "archivo": "S10aExcelALF_1.0.1_Setup.exe",
+    "version": "1.0.1",
+    "bytes": 112690852,
+    "sha": "CC58E18423959E18382876DF0A71010AF3D7B9F59A07DF034836EEFFC127F5DB",
     "en_release": false
    },
    "manual": "tutoriales/Manual_S10aExcelALF_1.0.pdf",
@@ -995,10 +995,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "HidrologiaVialALF_1.1.0_Setup.exe",
-    "version": "1.1.0",
-    "bytes": 85498144,
-    "sha": "36E2B2208A0A16C904DEAF11C098A57CB9B2A6759597891A60DAB788F81D6019",
+    "archivo": "HidrologiaVialALF_1.1.1_Setup.exe",
+    "version": "1.1.1",
+    "bytes": 87445647,
+    "sha": "F0DE17F22A7BBB79EF024B6DF554C361BA8D8062071DE8C2D8F0D5588A8FE0BF",
     "en_release": false
    },
    "manual": "tutoriales/Manual_HidrologiaVialALF_1.1.pdf",
@@ -1025,10 +1025,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "PavimentosALF_1.0.0_Setup.exe",
-    "version": "1.0.0",
-    "bytes": 64983508,
-    "sha": "CCFB658307EF8AC2ACC08BB4C1E18DF9C3CDB00297DA581CA691D11769E2EB0F",
+    "archivo": "PavimentosALF_1.0.1_Setup.exe",
+    "version": "1.0.1",
+    "bytes": 66939049,
+    "sha": "3831B132F4812D4FE7C9C0849D74E2CF5C87A1F4326CE4A688CE28A8AD14296B",
     "en_release": false
    },
    "manual": "tutoriales/Manual_PavimentosALF_1.0.pdf",
@@ -1055,10 +1055,10 @@
     "anual": 179
    },
    "instalador": {
-    "archivo": "PuentesALF_1.0.2_Setup.exe",
-    "version": "1.0.2",
-    "bytes": 72195444,
-    "sha": "93441329BD38E62687F7F7FB03A3613CE0BB983FA4032839ABA49B4758EBAFD6",
+    "archivo": "PuentesALF_1.0.3_Setup.exe",
+    "version": "1.0.3",
+    "bytes": 72582429,
+    "sha": "7D65A2D39055192D5B90B32F774C0D9ED155BC6ADF545E262DD6599639512A0B",
     "en_release": false
    },
    "manual": "tutoriales/Manual_PuentesALF_1.0.pdf",
