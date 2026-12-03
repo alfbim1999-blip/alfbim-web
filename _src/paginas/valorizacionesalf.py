@@ -49,13 +49,13 @@ def pagina(g):
                  "La obra de ejemplo es una institución educativa en Anguía, Chota (Cajamarca), con los índices INEI oficiales del área 2: "
                  "tres valorizaciones de mayo a julio de 2026 con K de 1.032, 1.030 y 1.034, adelanto directo y de materiales.")
         + shots([
-            (img + "ui_valorizacion.jpg", 1500, 878,
+            (img + "ui_valorizacion.jpg", 1500, 879,
              "Valorización del mes con los metrados presentados por el residente y los aprobados por el supervisor, partida por partida.",
              "Metrados del mes: residente y supervisor"),
-            (img + "ui_resumen.jpg", 1500, 878,
+            (img + "ui_resumen.jpg", 1500, 879,
              "Pestaña Resumen: costo directo, gastos generales, utilidad, valorización bruta, reajuste, deducciones por adelantos, amortizaciones, IGV y total a facturar.",
              "Resumen: de la valorización bruta al total a facturar"),
-            (img + "ui_reajuste_k.jpg", 1500, 878,
+            (img + "ui_reajuste_k.jpg", 1500, 879,
              "Pestaña Reajuste (K): índices INEI usados, K de cada fórmula con su detalle monomio por monomio y control del reajuste por atraso.",
              "Reajuste K monomio por monomio"),
             (img + "ui_curva_s.jpg", 1500, 878,
@@ -131,7 +131,7 @@ def pagina(g):
             "cta2": ("#validacion", "Ver la validación"),
             "trial": 'Gratis con todas las funciones · <a href="%s" target="_blank" rel="noopener">Manual (PDF)</a>' % p["manual"],
             "meta": ["Windows 10 / 11", "D.S. 011-79-VC", "Ley 32069 · Ley 30225"],
-            "img": {"src": img + "ui_resumen.jpg", "w": 1500, "h": 878,
+            "img": {"src": img + "ui_resumen.jpg", "w": 1500, "h": 879,
                     "alt": "Resumen de la valorización N.° 03 de julio de 2026 de la obra de ejemplo: valorización bruta, reajuste con K = 1.034, deducciones por adelantos, amortizaciones, IGV y total a facturar.",
                     "cap": "Resumen de la valorización · obra de ejemplo",
                     "legend": ["K con índices INEI", "Adelantos y tope 7-B"]},
