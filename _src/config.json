@@ -23,7 +23,7 @@
   {
    "id": "estructuras",
    "nombre": "Estructuras y BIM",
-   "desc": "Acero, metrados, láminas, memoria de cálculo, Revit ↔ ETABS, naves metálicas y revisión BIM.",
+   "desc": "Acero, metrados, láminas, memoria de cálculo, Revit ↔ ETABS, naves metálicas, desempeño sísmico, aislamiento sísmico y revisión BIM.",
    "corto": "Acero, metrados, ETABS y revisión BIM"
   },
   {
@@ -41,8 +41,8 @@
   {
    "id": "vias",
    "nombre": "Vías y transportes",
-   "desc": "Hidrología y drenaje con el Manual del MTC y diseño de pavimentos para carreteras, caminos vecinales y vías urbanas.",
-   "corto": "Drenaje y pavimentos"
+   "desc": "Hidrología y drenaje con el Manual del MTC, diseño de pavimentos y puentes de concreto para carreteras, caminos vecinales y vías urbanas.",
+   "corto": "Drenaje, pavimentos y puentes"
   },
   {
    "id": "obra",
@@ -315,6 +315,66 @@
    "manual": "tutoriales/Manual_NavesALF_1.0.pdf",
    "grupo_precio": "escritorio",
    "lamina": "WEB-29"
+  },
+  "desempenosismicoalf": {
+   "nombre": "DesempenoSismicoALF",
+   "linea": "estructuras",
+   "estado": "disponible",
+   "tipo": "escritorio",
+   "corto": "Desempeño sísmico con pushover y tiempo-historia",
+   "resumen": "Evaluación sísmica por desempeño de edificios de concreto armado y albañilería confinada con la E.030-2026: pushover con punto de desempeño (FEMA 440) y tiempo-historia no lineal con las verificaciones de los artículos 46 a 49, desde el modelo de ETABS.",
+   "chips": [
+    "Pushover",
+    "Tiempo-historia",
+    "E.030-2026 Art. 46–49",
+    "Rótulas NIST",
+    "Importa de ETABS"
+   ],
+   "meta": "Windows 10 / 11 · gratis con marca de agua",
+   "precio": {
+    "mensual": 25,
+    "anual": 179
+   },
+   "instalador": {
+    "archivo": "DesempenoSismicoALF_1.0.1_Setup.exe",
+    "version": "1.0.1",
+    "bytes": 87804962,
+    "sha": "89EAD4BC4D4141FA7D0A6FD271FBCFDDF2A8BD3B434F78D3F042E0828F50BC90",
+    "en_release": false
+   },
+   "manual": "tutoriales/Manual_DesempenoSismicoALF_1.0.pdf",
+   "grupo_precio": "escritorio",
+   "lamina": "WEB-30"
+  },
+  "aisladoresalf": {
+   "nombre": "AisladoresALF",
+   "linea": "estructuras",
+   "estado": "disponible",
+   "tipo": "escritorio",
+   "corto": "Aislamiento sísmico en la base con la E.031",
+   "resumen": "Análisis y diseño de edificaciones con aislamiento sísmico en la base según la Norma E.031: aisladores LRB, HDR y de péndulo de fricción, procedimiento estático, modal espectral y tiempo-historia, dimensionado del aislador, memoria, planos y exportación a ETABS.",
+   "chips": [
+    "E.031",
+    "LRB · HDR · FPS",
+    "Límites superior e inferior",
+    "Tiempo-historia",
+    "Exporta a ETABS"
+   ],
+   "meta": "Windows 10 / 11 · gratis con marca de agua",
+   "precio": {
+    "mensual": 25,
+    "anual": 179
+   },
+   "instalador": {
+    "archivo": "AisladoresALF_1.0.2_Setup.exe",
+    "version": "1.0.2",
+    "bytes": 94142650,
+    "sha": "79604E24E17D64E1D922C3AD7BB1886A9794ACDB6FFCE6F4C9A7117172CAD243",
+    "en_release": false
+   },
+   "manual": "tutoriales/Manual_AisladoresALF_1.0.pdf",
+   "grupo_precio": "escritorio",
+   "lamina": "WEB-31"
   },
   "planosalf": {
    "nombre": "PlanosALF",
@@ -974,6 +1034,36 @@
    "manual": "tutoriales/Manual_PavimentosALF_1.0.pdf",
    "grupo_precio": "escritorio",
    "lamina": "WEB-28"
+  },
+  "puentesalf": {
+   "nombre": "PuentesALF",
+   "linea": "vias",
+   "estado": "disponible",
+   "tipo": "escritorio",
+   "corto": "Puentes de concreto con el Manual de Puentes del MTC",
+   "resumen": "Análisis y diseño de puentes losa y de vigas T de concreto armado según el Manual de Puentes del MTC (2018): carga HL-93, líneas de influencia, losa, vigas, diafragmas, apoyos, estribos y pilares, con memoria, planos DXF y metrados.",
+   "chips": [
+    "Manual de Puentes MTC",
+    "HL-93",
+    "Vigas T y losa",
+    "Estribos y apoyos",
+    "Memoria y planos"
+   ],
+   "meta": "Windows 10 / 11 · gratis con marca de agua",
+   "precio": {
+    "mensual": 25,
+    "anual": 179
+   },
+   "instalador": {
+    "archivo": "PuentesALF_1.0.2_Setup.exe",
+    "version": "1.0.2",
+    "bytes": 72195444,
+    "sha": "93441329BD38E62687F7F7FB03A3613CE0BB983FA4032839ABA49B4758EBAFD6",
+    "en_release": false
+   },
+   "manual": "tutoriales/Manual_PuentesALF_1.0.pdf",
+   "grupo_precio": "escritorio",
+   "lamina": "WEB-32"
   }
  },
  "packs": {
@@ -1007,7 +1097,7 @@
  },
  "precios_lanzamiento": {
   "fecha": "2026-11-15",
-  "nota": "Precios de lanzamiento aprobados el 15-nov-2026 (reemplazan a todos los anteriores; ya no hay plan de 3 meses ni primer mes a mitad de precio). Revit (AceroALF, MetradosALF, ElectricasALF, SanitariasALF, CadRevitALF, EtabsRevitALF, CheckerALF, Simulacion4DALF): S/ 25 al mes, S/ 119 por 6 meses, S/ 199 al año; prueba gratis de 14 días. Escritorio (PresupuestoALF, CronogramaALF, ValorizacionesALF, PlazosALF, InformeMensualALF, MemoriaEstructuralALF, SaneamientoRuralALF): S/ 25 al mes, S/ 179 al año; versión gratuita con marca de agua. Calculadoras (MaximaDemandaALF, DotacionALF, RedesInterioresALF): S/ 12 al mes, S/ 79 al año. Pack Obra S/ 349 al año. Pack ALF_BIM S/ 599 al año. PlanosALF y las 2 plantillas Excel: gratis. Programas nuevos (1-dic-2026): LiquidacionALF, CuadernoVozALF, HidrologiaVialALF, PavimentosALF y NavesALF en el nivel Escritorio; S10aExcelALF en el nivel Calculadoras.",
+  "nota": "Precios de lanzamiento aprobados el 15-nov-2026 (reemplazan a todos los anteriores; ya no hay plan de 3 meses ni primer mes a mitad de precio). Revit (AceroALF, MetradosALF, ElectricasALF, SanitariasALF, CadRevitALF, EtabsRevitALF, CheckerALF, Simulacion4DALF): S/ 25 al mes, S/ 119 por 6 meses, S/ 199 al año; prueba gratis de 14 días. Escritorio (PresupuestoALF, CronogramaALF, ValorizacionesALF, PlazosALF, InformeMensualALF, MemoriaEstructuralALF, SaneamientoRuralALF): S/ 25 al mes, S/ 179 al año; versión gratuita con marca de agua. Calculadoras (MaximaDemandaALF, DotacionALF, RedesInterioresALF): S/ 12 al mes, S/ 79 al año. Pack Obra S/ 349 al año. Pack ALF_BIM S/ 599 al año. PlanosALF y las 2 plantillas Excel: gratis. Programas nuevos (1-dic-2026): LiquidacionALF, CuadernoVozALF, HidrologiaVialALF, PavimentosALF y NavesALF en el nivel Escritorio; S10aExcelALF en el nivel Calculadoras. Programas nuevos (2-dic-2026): DesempenoSismicoALF, AisladoresALF y PuentesALF en el nivel Escritorio (A CONFIRMAR por Anderson).",
   "grupos": {
    "revit": {
     "mensual": 25,

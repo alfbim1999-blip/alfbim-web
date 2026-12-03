@@ -72,7 +72,8 @@ def construir(g):
              "cronogramaalf": "Cronograma", "valorizacionesalf": "Valorizaciones", "plazosalf": "Plazos",
              "informemensualalf": "Informe mensual", "simulacion4dalf": "Simulación 4D",
              "liquidacionalf": "Liquidación", "cuadernovozalf": "Cuaderno por voz", "s10aexcelalf": "S10 a Excel",
-             "hidrologiavialalf": "Hidrología vial", "pavimentosalf": "Pavimentos", "navesalf": "Naves metálicas"}
+             "hidrologiavialalf": "Hidrología vial", "pavimentosalf": "Pavimentos", "navesalf": "Naves metálicas",
+             "desempenosismicoalf": "Desempeño sísmico", "aisladoresalf": "Aisladores sísmicos", "puentesalf": "Puentes"}
     filas = []
     for ln in CFG["lineas"]:
         ids = [k for k, p in P.items() if p["linea"] == ln["id"]]
