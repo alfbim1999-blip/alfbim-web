@@ -332,8 +332,8 @@
    ],
    "meta": "Windows 10 / 11 · gratis con marca de agua",
    "precio": {
-    "mensual": 25,
-    "anual": 179
+    "mensual": 20,
+    "anual": 149
    },
    "instalador": {
     "archivo": "DesempenoSismicoALF_1.0.2_Setup.exe",
@@ -362,8 +362,8 @@
    ],
    "meta": "Windows 10 / 11 · gratis con marca de agua",
    "precio": {
-    "mensual": 25,
-    "anual": 179
+    "mensual": 20,
+    "anual": 149
    },
    "instalador": {
     "archivo": "AisladoresALF_1.0.3_Setup.exe",
@@ -1051,8 +1051,8 @@
    ],
    "meta": "Windows 10 / 11 · gratis con marca de agua",
    "precio": {
-    "mensual": 25,
-    "anual": 179
+    "mensual": 20,
+    "anual": 149
    },
    "instalador": {
     "archivo": "PuentesALF_1.0.3_Setup.exe",
@@ -1097,7 +1097,7 @@
  },
  "precios_lanzamiento": {
   "fecha": "2026-11-15",
-  "nota": "Precios de lanzamiento aprobados el 15-nov-2026 (reemplazan a todos los anteriores; ya no hay plan de 3 meses ni primer mes a mitad de precio). Revit (AceroALF, MetradosALF, ElectricasALF, SanitariasALF, CadRevitALF, EtabsRevitALF, CheckerALF, Simulacion4DALF): S/ 25 al mes, S/ 119 por 6 meses, S/ 199 al año; prueba gratis de 14 días. Escritorio (PresupuestoALF, CronogramaALF, ValorizacionesALF, PlazosALF, InformeMensualALF, MemoriaEstructuralALF, SaneamientoRuralALF): S/ 25 al mes, S/ 179 al año; versión gratuita con marca de agua. Calculadoras (MaximaDemandaALF, DotacionALF, RedesInterioresALF): S/ 12 al mes, S/ 79 al año. Pack Obra S/ 349 al año. Pack ALF_BIM S/ 599 al año. PlanosALF y las 2 plantillas Excel: gratis. Programas nuevos (1-dic-2026): LiquidacionALF, CuadernoVozALF, HidrologiaVialALF, PavimentosALF y NavesALF en el nivel Escritorio; S10aExcelALF en el nivel Calculadoras. Programas nuevos (2-dic-2026): DesempenoSismicoALF, AisladoresALF y PuentesALF en el nivel Escritorio (A CONFIRMAR por Anderson).",
+  "nota": "Precios de lanzamiento aprobados el 15-nov-2026 (reemplazan a todos los anteriores; ya no hay plan de 3 meses ni primer mes a mitad de precio). Revit (AceroALF, MetradosALF, ElectricasALF, SanitariasALF, CadRevitALF, EtabsRevitALF, CheckerALF, Simulacion4DALF): S/ 25 al mes, S/ 119 por 6 meses, S/ 199 al año; prueba gratis de 14 días. Escritorio (PresupuestoALF, CronogramaALF, ValorizacionesALF, PlazosALF, InformeMensualALF, MemoriaEstructuralALF, SaneamientoRuralALF): S/ 25 al mes, S/ 179 al año; versión gratuita con marca de agua. Calculadoras (MaximaDemandaALF, DotacionALF, RedesInterioresALF): S/ 12 al mes, S/ 79 al año. Pack Obra S/ 349 al año. Pack ALF_BIM S/ 599 al año. PlanosALF y las 2 plantillas Excel: gratis. Programas nuevos (1-dic-2026): LiquidacionALF, CuadernoVozALF, HidrologiaVialALF, PavimentosALF y NavesALF en el nivel Escritorio; S10aExcelALF en el nivel Calculadoras. Programas nuevos (2-dic-2026): DesempenoSismicoALF, AisladoresALF y PuentesALF a S/ 20 al mes (aprobado por Anderson el 3-dic-2026) y S/ 149 al año (propuesto).",
   "grupos": {
    "revit": {
     "mensual": 25,
