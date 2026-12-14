@@ -87,7 +87,7 @@ def pagina(g):
              "trámite antes del 12-abr-2025."),
         ], cls="outs outs-3")
         + '<p class="fine">De dónde sale cada número, y qué es norma y qué es criterio del proyectista, está en el documento '
-          '<a href="tutoriales/Normativa_DotacionALF_1.0.pdf" target="_blank" rel="noopener">Normativa y criterios de cálculo (PDF)</a>. '
+          '<a href="tutoriales/Normativa_DotacionALF_1.1.pdf" target="_blank" rel="noopener">Normativa y criterios de cálculo (PDF)</a>. '
           'La memoria declara los criterios en un apartado propio.</p>',
         "norma")
 
@@ -161,7 +161,7 @@ def pagina(g):
         "dl_titulo": "Descarga DotacionALF gratis",
         "dl_texto": "Instalador para Windows 10 y 11; no necesita Python. Trae tres ejemplos: vivienda en Chota, edificio multifamiliar "
                     "en Lima y colegio en Cajamarca.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_DotacionALF_1.0.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_DotacionALF_1.1.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
         "plataforma": "Windows 10 / 11",
         "tm": "Word y Excel son marcas de Microsoft. DotacionALF es un desarrollo independiente de ALF_BIM y no está afiliado a ellas.",
         "jsonld": jsonld,

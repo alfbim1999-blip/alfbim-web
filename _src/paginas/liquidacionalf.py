@@ -75,7 +75,7 @@ def pagina(g):
             ("MORA", "S/ 149,961.14", "Penalidad por mora del mismo informe, con el monto vigente que usó la Entidad."),
             ("PRONIED", "S/ 10,279.48", "Reintegro autorizado del cerco de la I.E. N.° 1512 de Sullana, con el tope por atraso del art. 7-B."),
         ], cls="outs outs-3")
-        + '<p class="fine">Los criterios y los puntos que la norma no precisa están en <a href="tutoriales/Normativa_LiquidacionALF_1.0.pdf" '
+        + '<p class="fine">Los criterios y los puntos que la norma no precisa están en <a href="tutoriales/Normativa_LiquidacionALF.pdf" '
           'target="_blank" rel="noopener">Base legal (PDF)</a>.</p>',
         "validacion")
 
@@ -138,7 +138,7 @@ def pagina(g):
         "faq": faq_items,
         "dl_titulo": "Descarga LiquidacionALF gratis",
         "dl_texto": "Instalador para Windows 10 y 11; no necesita Python ni permisos de administrador. Trae una liquidación de ejemplo.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_LiquidacionALF_1.0.pdf" target="_blank" rel="noopener">Base legal (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_LiquidacionALF.pdf" target="_blank" rel="noopener">Base legal (PDF)</a>',
         "plataforma": "Windows 10 / 11",
         "tm": "Excel y Word son marcas de Microsoft. LiquidacionALF es un desarrollo independiente de ALF_BIM y no está afiliado a "
               "Microsoft ni a las Entidades citadas.",

@@ -98,7 +98,7 @@ def pagina(g):
         ])
         + '<p class="fine">Criterios de cómputo: días calendario salvo que el Reglamento diga «días hábiles» (art. 105.3); se excluye el día '
           'inicial y, si el último día es inhábil, vence el siguiente hábil (Código Civil, art. 183). Cada plazo con su artículo está en '
-          '<a href="tutoriales/Normativa_PlazosALF_1.0.pdf" target="_blank" rel="noopener">Normativa y criterios de cómputo (PDF)</a>.</p>',
+          '<a href="tutoriales/Normativa_PlazosALF_1.3.pdf" target="_blank" rel="noopener">Normativa y criterios de cómputo (PDF)</a>.</p>',
         "")
 
     faq_items = [
@@ -152,7 +152,7 @@ def pagina(g):
         "dl_titulo": "Descarga PlazosALF gratis",
         "dl_texto": "Instalador para Windows 10 y 11; no necesita Python. Trae obras de ejemplo, incluida una de diseño y construcción, "
                     "y la plantilla de asientos en Excel.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_PlazosALF_1.0.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_PlazosALF_1.3.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
         "plataforma": "Windows 10 / 11",
         "tm": "Word, Excel y Outlook son marcas de Microsoft. Google Calendar es marca de Google. WhatsApp es marca de Meta. "
               "PlazosALF es un desarrollo independiente de ALF_BIM y no está afiliado a ellas.",

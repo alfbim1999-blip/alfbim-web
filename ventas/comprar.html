@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comprar licencia · ALF_BIM</title>
+<meta name="description" content="Compra tu licencia de ALF_BIM con tarjeta, Yape o PagoEfectivo (Mercado Pago), o con Yape/BCP directo. La licencia llega por correo.">
+<meta name="robots" content="noindex, follow">
+<link rel="stylesheet" href="ventas.css">
+</head>
+<body>
+<header class="barra"><a href="/" class="marca">ALF_BIM</a></header>
+<main class="compra">
+  <h1>Comprar licencia</h1>
+  <p class="nota" id="aviso-renovar" hidden>Estás renovando: la licencia nueva empieza cuando termine la actual, así no pierdes días.</p>
+  <div class="error" id="error-general" role="alert" hidden></div>
+
+  <form id="form-compra" novalidate>
+    <section>
+      <h2>1. Programa y plan</h2>
+      <label for="programa">Programa</label>
+      <select id="programa" name="programa" required></select>
+      <p class="nota" id="corto"></p>
+      <fieldset id="planes" class="planes"><legend>Plan</legend></fieldset>
+      <p class="precio" id="precio" aria-live="polite"></p>
+      <p class="nota" id="institucional" hidden></p>
+    </section>
+
+    <section>
+      <h2>2. ID de equipo</h2>
+      <div class="donde">
+        <b>Dónde encontrarlo:</b> <span id="donde-id"></span>
+        <p class="nota">Cada programa tiene su propio ID. Tiene 16 caracteres en grupos de 4 (por ejemplo K7PQ-2M4D-XHAT-6TUC) y solo usa letras de la A a la Z y números del 2 al 7. Cópialo y pégalo; no lo escribas a mano.</p>
+      </div>
+      <label for="equipo">ID de equipo</label>
+      <input id="equipo" name="equipo" required autocomplete="off" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX" maxlength="24">
+      <label for="equipo2">Repite el ID de equipo</label>
+      <input id="equipo2" name="equipo2" required autocomplete="off" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX" maxlength="24">
+      <p class="error-campo" id="error-equipo" aria-live="polite"></p>
+    </section>
+
+    <section>
+      <h2>3. Tus datos</h2>
+      <label for="nombre">Nombre completo o de tu empresa (será el titular de la licencia)</label>
+      <input id="nombre" name="nombre" required maxlength="80" autocomplete="name">
+      <label for="correo">Correo (ahí llega la licencia)</label>
+      <input id="correo" name="correo" type="email" required maxlength="120" autocomplete="email">
+      <label for="cupon">Cupón de descuento (opcional)</label>
+      <input id="cupon" name="cupon" maxlength="20" autocomplete="off">
+      <label class="check"><input type="checkbox" id="acepto" name="acepto" required>
+        Autorizo a ALF_BIM a usar mi nombre, correo e ID de equipo para emitir y enviarme la licencia y avisarme de su
+        renovación (puedo darme de baja de los avisos en cada correo). Mis datos no se venden ni se comparten, salvo con
+        los proveedores que hacen posible la venta. <a href="privacidad.html">Política de privacidad</a>.</label>
+      <label class="check"><input type="checkbox" id="novedades" name="novedades">
+        Opcional: quiero recibir novedades y ofertas de ALF_BIM por correo.</label>
+    </section>
+
+    <section>
+      <h2>4. Pago</h2>
+      <div class="pestanas" role="tablist">
+        <button type="button" role="tab" aria-selected="true" data-medio="mercadopago">Tarjeta, Yape o PagoEfectivo</button>
+        <button type="button" role="tab" aria-selected="false" data-medio="directo">Yape / BCP directo</button>
+      </div>
+      <div id="panel-mp">
+        <p>Pagas en Mercado Pago (tarjeta de crédito o débito, Yape o PagoEfectivo). Si se aprueba, la licencia llega a tu correo en minutos.</p>
+        <button type="submit" class="boton" id="pagar-mp">Pagar con Mercado Pago</button>
+      </div>
+      <div id="panel-directo" hidden>
+        <div class="datos-pago" id="datos-pago"></div>
+        <label for="medio">Pagué por</label>
+        <select id="medio" name="medio"><option value="yape">Yape</option><option value="bcp">Transferencia BCP</option></select>
+        <label for="operacion">N.º de operación (opcional)</label>
+        <input id="operacion" name="operacion" maxlength="30" autocomplete="off">
+        <label for="comprobante">Captura o PDF del comprobante (máx. 5 MB)</label>
+        <input id="comprobante" name="comprobante" type="file" accept="image/jpeg,image/png,image/webp,application/pdf">
+        <p class="nota">Revisamos el pago y te enviamos la licencia por correo, normalmente en pocas horas (horario de oficina).</p>
+        <button type="submit" class="boton" id="enviar-directo">Enviar comprobante</button>
+      </div>
+    </section>
+  </form>
+
+  <section class="ayuda">
+    <p>¿Dudas? Escríbenos por <a id="enlace-wa" href="#" rel="noopener">WhatsApp</a>. Los packs (varios programas) y la licencia institucional para Entidades se compran por WhatsApp.</p>
+    <p class="nota" id="packs"></p>
+  </section>
+</main>
+<script src="ventas.js"></script>
+</body>
+</html>

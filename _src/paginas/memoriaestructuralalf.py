@@ -79,7 +79,7 @@ def pagina(g):
               "Planta con el centro de masa y el de rigidez"]),
         ], cls="outs outs-3")
         + '<p class="fine">De dónde sale cada verificación y su artículo está en el documento '
-          '<a href="tutoriales/Normativa_MemoriaEstructuralALF_1.0.pdf" target="_blank" rel="noopener">Criterios normativos (PDF)</a>.</p>',
+          '<a href="tutoriales/Normativa_MemoriaEstructuralALF_1.4.pdf" target="_blank" rel="noopener">Criterios normativos (PDF)</a>.</p>',
         "entrega", tono="tone-stone")
 
     validado = section(
@@ -148,7 +148,7 @@ def pagina(g):
         "faq": faq_items,
         "dl_titulo": "Descarga MemoriaEstructuralALF",
         "dl_texto": "Instalador para Windows 10 y 11 de 64 bits; no necesita administrador. Necesitas ETABS 21 con licencia en la misma computadora.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_MemoriaEstructuralALF_1.0.pdf" target="_blank" rel="noopener">Criterios normativos (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_MemoriaEstructuralALF_1.4.pdf" target="_blank" rel="noopener">Criterios normativos (PDF)</a>',
         "plataforma": "Windows 10 / 11 · ETABS 21",
         "tm": "ETABS es marca registrada de Computers and Structures, Inc. Word y Excel son marcas de Microsoft. MemoriaEstructuralALF es un desarrollo independiente de ALF_BIM y no está afiliado a ellas.",
         "jsonld": jsonld,

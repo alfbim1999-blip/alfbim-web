@@ -64,7 +64,7 @@ def pagina(g):
               "Un diagrama por tablero"]),
         ], cls="outs outs-3")
         + '<p class="fine">Las reglas y los criterios de cálculo están en el documento '
-          '<a href="tutoriales/Normativa_MaximaDemandaALF_1.0.pdf" target="_blank" rel="noopener">Normativa y criterios de cálculo (PDF)</a>.</p>',
+          '<a href="tutoriales/Normativa_MaximaDemandaALF_1.2.pdf" target="_blank" rel="noopener">Normativa y criterios de cálculo (PDF)</a>.</p>',
         "entrega", tono="tone-stone")
 
     pasos = section(
@@ -128,7 +128,7 @@ def pagina(g):
         "dl_titulo": "Descarga MaximaDemandaALF",
         "dl_texto": "Instalador para Windows 10 y 11 de 64 bits; no necesita administrador. Trae tres ejemplos: vivienda unifamiliar, edificio "
                     "multifamiliar de 5 pisos e institución educativa con tablero general.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_MaximaDemandaALF_1.0.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_MaximaDemandaALF_1.2.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
         "plataforma": "Windows 10 / 11",
         "tm": "Revit es marca registrada de Autodesk, Inc. Word y Excel son marcas de Microsoft. MaximaDemandaALF es un desarrollo independiente de ALF_BIM y no está afiliado a ellas.",
         "jsonld": jsonld,

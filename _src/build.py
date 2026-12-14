@@ -140,7 +140,8 @@ def precios_html(pid):
     else:
         planes.append(dict(n="Gratis", amt="S/ 0", per="para siempre", ps="Todas las funciones", promo="Las salidas llevan «VERSIÓN DE EVALUACIÓN»",
                            feat=False, li=["Cálculo completo en pantalla", "Ejemplos incluidos", "Sin fecha de vencimiento"], msg=None))
-        planes.append(dict(n="Mensual", amt=soles(m), per="/ mes", ps=usd(m) + " al mes", promo="Precio de lanzamiento",
+        planes.append(dict(n="Mensual", amt=soles(m), per="/ mes", ps=usd(m) + " al mes" + (
+                               " · o %s por 6 meses" % soles(pr["m6"]) if pr.get("m6") else ""), promo="Precio de lanzamiento",
                            feat=False, li=["Salidas sin marca de agua", "1 PC", "Soporte por correo en 48 h", "Actualizaciones incluidas"],
                            msg="la licencia mensual"))
         planes.append(dict(n="Anual", amt=soles(a), per="/ año", ps="Equivale a %s al mes" % soles(round(a / 12, 2)),
@@ -148,9 +149,18 @@ def precios_html(pid):
                            li=["Salidas sin marca de agua", "1 PC · 1 cambio de PC al año", "Soporte por WhatsApp", "Actualizaciones incluidas"],
                            msg="la licencia anual"))
         intro = "Descárgalo gratis y usa todas las funciones. Con la licencia, las memorias, los PDF y los Excel salen sin marca de agua."
+    inst = pr.get("institucional")
+    if inst:  # licencia para Entidades (decidido el 7-dic-2026): precio por año hasta N equipos; más equipos, a cotizar
+        planes.append(dict(n="Entidad", amt=soles(inst["anual"]), per="/ año", ps="Hasta %d equipos" % inst["equipos"],
+                           promo="¿Más de %d equipos? Cotiza por WhatsApp" % inst["equipos"], feat=False,
+                           li=["Licencia a nombre de la Entidad", "Hasta %d equipos" % inst["equipos"], "Soporte por WhatsApp",
+                               "Actualizaciones incluidas"],
+                           msg="la licencia institucional (hasta %d equipos)" % inst["equipos"],
+                           cotizar="Hola ALF_BIM, quiero cotizar la licencia institucional de %s para más de %d equipos." % (
+                               nom, inst["equipos"])))
     h = ['<section class="block pricing" id="precios"><div class="wrap">',
          sec_head("Precios de lanzamiento", "Todas las funciones en todos los planes", intro + " Pagas con " + CFG["pagos"] + "."),
-         '<div class="plans">']
+         '<div class="plans%s">' % (" plans-4" if len(planes) == 4 else "")]
     for pl in planes:
         h.append('<article class="plan%s">' % (" feat" if pl["feat"] else ""))
         if pl["feat"]:
@@ -159,10 +169,20 @@ def precios_html(pid):
         h.append('<div class="price"><span class="amt mono">%s</span><span class="per">%s</span></div>' % (pl["amt"], pl["per"]))
         h.append('<p class="ps">%s</p><p class="promo">%s</p>' % (pl["ps"], pl["promo"]))
         h.append("<ul>" + "".join("<li>%s</li>" % x for x in pl["li"]) + "</ul>")
-        if pl["msg"]:
+        clave_plan = {"Mensual": "mensual", "6 meses": "m6", "Anual": "anual"}.get(pl["n"])
+        if pl["msg"] and compra_en_linea(pid) and clave_plan:
+            # Compra en línea (9-dic-2026): página ventas/comprar.html; hoy solo Yape/BCP directo (Mercado Pago se activa solo
+            # cuando el servidor tiene su clave). WhatsApp queda como segunda opción.
+            cls = "btn btn-primary" if pl["feat"] else "btn btn-ghost"
+            h.append('<a class="%s" href="ventas/comprar.html?programa=%s&amp;plan=%s">Comprar</a>' % (cls, E(pid), clave_plan))
+            h.append('<a class="fine" style="display:block;text-align:center;margin-top:.4rem" href="%s" target="_blank" rel="noopener">o por WhatsApp</a>' % (
+                E(wa("Hola ALF_BIM, quiero %s de %s." % (pl["msg"], nom)))))
+        elif pl["msg"]:
             cls = "btn btn-primary" if pl["feat"] else "btn btn-ghost"
             h.append('<a class="%s" href="%s" target="_blank" rel="noopener">Comprar por WhatsApp%s</a>' % (
                 cls, E(wa("Hola ALF_BIM, quiero %s de %s." % (pl["msg"], nom))), ARROW_OUT if pl["feat"] else ""))
+            if pl.get("cotizar"):
+                h.append('<a class="btn btn-ghost" href="%s" target="_blank" rel="noopener">Cotizar</a>' % E(wa(pl["cotizar"])))
         else:
             h.append('<a class="btn btn-ghost" href="#descargar">Descargar gratis</a>')
         h.append("</article>")
@@ -174,6 +194,11 @@ def precios_html(pid):
              '<a href="terminos.html">términos y condiciones</a>.</p>' % CFG["tipo_cambio"])
     h.append("</div></section>")
     return "".join(h)
+
+def compra_en_linea(pid):
+    """True si la página de compra está encendida (ventas_en_linea.compra) y el programa se vende en línea."""
+    vl = CFG.get("ventas_en_linea") or {}
+    return bool(vl.get("compra")) and pid in (vl.get("programas") or [])
 
 def packs_html(pid=None):
     items = []
@@ -529,12 +554,26 @@ def escribir_sitemap():
         filas.append("  <url><loc>%s%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>" % (base, slug, fecha, prio))
     (RAIZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + "\n".join(filas) + "\n</urlset>\n", encoding="utf-8")
-    (RAIZ / "robots.txt").write_text("User-agent: *\nAllow: /\nDisallow: /reclamo-enviado\n\nSitemap: %ssitemap.xml\n" % base, encoding="utf-8")
+    (RAIZ / "robots.txt").write_text("User-agent: *\nAllow: /\nDisallow: /reclamo-enviado\nDisallow: /ventas/\n\nSitemap: %ssitemap.xml\n" % base, encoding="utf-8")
 
 HECHAS_A_MANO = ["aceroalf", "presupuestoalf", "cronogramaalf", "informemensualalf", "saneamientoruralalf"]
 PAUSADAS = SRC / "pausadas"
 
 # ---------------------------------------------------------------- principal
+def aplicar_chat():
+    """Chat de ventas (30_VENTAS_AUTOMATICAS/09_WEB): se pone antes de </body> solo con ventas_en_linea.chat = true;
+    con false (lo normal hasta publicar el servidor de ventas) se quita de todas las páginas."""
+    vl = CFG.get("ventas_en_linea") or {}
+    tag = ('<!--ALF:chat--><script src="assets/chat-widget.js" data-api="%s" data-turnstile="%s" defer></script><!--/ALF:chat-->'
+           % (vl.get("api", ""), vl.get("turnstile", "")))
+    for f in RAIZ.glob("*.html"):
+        s = f.read_text(encoding="utf-8")
+        n = re.sub(r"<!--ALF:chat-->.*?<!--/ALF:chat-->\n?", "", s, flags=re.S)
+        if vl.get("chat") and "</body>" in n:
+            n = n.replace("</body>", tag + "\n</body>", 1)
+        if n != s:
+            f.write_text(n, encoding="utf-8")
+
 def main():
     hechas, pausa = [], []
     for f in sorted((SRC / "paginas").glob("*.py")):
@@ -581,6 +620,7 @@ def main():
         s = f.read_text(encoding="utf-8")
         if "<!--ALF:gh-->" in s:
             f.write_text(CHROME.aplicar(s, CFG, social_html(), activos.get(f.name, "")), encoding="utf-8")
+    aplicar_chat()
     escribir_sitemap()
     print("Completas:", ", ".join(hechas) or "-")
     print("Próximamente:", ", ".join(pausa) or "-")

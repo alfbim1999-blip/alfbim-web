@@ -69,7 +69,7 @@ def pagina(g):
               "Exportación en imagen"]),
         ], cls="outs outs-3")
         + '<p class="fine">Los criterios de cálculo y sus numerales están en el documento '
-          '<a href="tutoriales/Normativa_RedesInterioresALF_1.0.pdf" target="_blank" rel="noopener">Normativa y criterios (PDF)</a>.</p>',
+          '<a href="tutoriales/Normativa_RedesInterioresALF_1.1.pdf" target="_blank" rel="noopener">Normativa y criterios (PDF)</a>.</p>',
         "entrega", tono="tone-stone")
 
     revit = section(
@@ -131,7 +131,7 @@ def pagina(g):
         "faq": faq_items,
         "dl_titulo": "Descarga RedesInterioresALF",
         "dl_texto": "Instalador para Windows 10 y 11 de 64 bits; no necesita administrador. Trae ejemplos de vivienda unifamiliar y de edificio multifamiliar.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_RedesInterioresALF_1.0.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_RedesInterioresALF_1.1.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
         "plataforma": "Windows 10 / 11",
         "tm": "Revit es marca registrada de Autodesk, Inc. Word y Excel son marcas de Microsoft. RedesInterioresALF es un desarrollo independiente de ALF_BIM y no está afiliado a ellas.",
         "jsonld": jsonld,

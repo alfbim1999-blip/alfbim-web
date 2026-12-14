@@ -1,4 +1,4 @@
-"""Página de AisladoresALF (ALF-32). Fuentes: VENTA/27_AisladoresALF/6_INTERNO/FICHA_WEB_AisladoresALF.md, el manual 1.0 (capturas) y la muestra. Preparada el 2-dic-2026, sin publicar."""
+"""Página de AisladoresALF (ALF-32). Fuentes: VENTA/27_AisladoresALF/6_INTERNO/FICHA_WEB_AisladoresALF.md, el manual 1.2 (capturas) y la muestra. Preparada el 2-dic-2026, sin publicar."""
 import json
 
 
@@ -66,10 +66,12 @@ def pagina(g):
 
     faq_items = [
         ("¿Qué norma usa?", "La Norma E.031 Aislamiento Sísmico (D.S. 030-2019-VIVIENDA), con la E.030-2026 para la superestructura. Los criterios están en el "
-         "documento <a href=\"tutoriales/Normativa_AisladoresALF_1.0.pdf\" target=\"_blank\" rel=\"noopener\">Normativa (PDF)</a>."),
+         "documento <a href=\"tutoriales/Normativa_AisladoresALF_1.2.pdf\" target=\"_blank\" rel=\"noopener\">Normativa (PDF)</a>."),
         ("¿Qué aisladores cubre?", "Elastoméricos con núcleo de plomo (LRB), de alto amortiguamiento (HDR) y péndulos de fricción simple (FPS) y triple (TFP)."),
-        ("¿Qué debo confirmar en mi proyecto?", "Las cargas verticales de los aisladores se calculan por el método rígido con CV = 0.25·CM: confírmalas con las "
+        ("¿Qué debo revisar en mi proyecto?", "Las cargas verticales de los aisladores se calculan por el método rígido: compáralas con las "
          "fuerzas axiales de tu modelo. Las propiedades del catálogo son típicas: usa las del fabricante y sus ensayos de prototipo."),
+        ("¿De dónde salen los valores que la norma no fija?", "La página «Criterios y fuentes» del programa los reúne: cada uno con su fuente publicada o, si "
+         "ninguna lo fija, con la razón del criterio. Los puedes cambiar y la memoria declara el valor usado."),
         ("¿Trae registros sísmicos?", "No. Un proyecto real usa al menos 7 pares de registros reales consistentes con el sitio; los del ejemplo son simulados."),
         ("¿Necesito ETABS?", "No para calcular. Para exportar o importar el modelo, sí (versión 19 o superior)."),
         ("¿Quién firma la memoria?", "El ingeniero civil colegiado responsable. AisladoresALF es una herramienta de cálculo."),
@@ -112,7 +114,7 @@ def pagina(g):
         "faq": faq_items,
         "dl_titulo": "Descarga AisladoresALF",
         "dl_texto": "Instalador para Windows 10 y 11 de 64 bits. Trae el ejemplo del hospital aislado de 4 pisos.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_AisladoresALF_1.0.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_AisladoresALF_1.2.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
         "plataforma": "Windows 10 / 11",
         "tm": "ETABS es marca de Computers and Structures, Inc. AisladoresALF es un desarrollo independiente de ALF_BIM y no está afiliado a ella.",
         "jsonld": jsonld,

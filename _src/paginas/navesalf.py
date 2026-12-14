@@ -38,7 +38,6 @@ def pagina(g):
               "Metrados en kg para PresupuestoALF"]),
             ("MODELOS", "A otros programas", "Para revisar o seguir trabajando.",
              ["ETABS por su API",
-              "SAP2000",
               "IFC para Revit"]),
         ], cls="outs outs-3"),
         "funciones", first=True)
@@ -57,7 +56,7 @@ def pagina(g):
              "Resultados del diseño: perfil de cada grupo, demanda/capacidad y deflexiones, con el modelo coloreado.",
              "Resultados del diseño"),
             (img + "salidas.jpg", 1500, 824,
-             "Salidas: memoria, Excel, planos DXF, metrados para PresupuestoALF, reacciones y modelos de ETABS, SAP2000 e IFC.",
+             "Salidas: memoria, Excel, planos DXF, metrados para PresupuestoALF, reacciones y modelos de ETABS e IFC.",
              "Salidas"),
         ], style="margin-top:.5rem")
         + '<p class="fine" style="margin-top:1.2rem">Sin licencia, el cálculo es completo; la memoria, el Excel y los planos llevan la '
@@ -71,16 +70,16 @@ def pagina(g):
             ("Geometría", "Elige el tipo de cobertura y escribe la luz, la longitud, los pórticos y la altura."),
             ("Cargas y sismo", "Elige la cobertura y el distrito; el viento y el sismo salen de la norma."),
             ("Calcula y optimiza", "El programa analiza, diseña y elige el perfil más liviano que cumple en cada grupo."),
-            ("Exporta", "Memoria, Excel, planos, metrados y los modelos para ETABS, SAP2000 o Revit."),
+            ("Exporta", "Memoria, Excel, planos, metrados y los modelos para ETABS o Revit."),
         ]),
         "")
 
     faq_items = [
         ("¿Qué normas usa?", "Las normas E.020 (cargas), E.030-2026 (sismo) y E.090 (estructuras metálicas) del RNE, y AISI S100 para "
-         "las correas. Los criterios están en el documento <a href=\"tutoriales/Normativa_NavesALF_1.0.pdf\" target=\"_blank\" "
+         "las correas. Los criterios están en el documento <a href=\"tutoriales/Normativa_NavesALF_1.3.pdf\" target=\"_blank\" "
          "rel=\"noopener\">Normativa (PDF)</a>."),
         ("¿Qué estructuras cubre?", "Tijerales a dos aguas, a un agua y curvos, y pórticos de perfiles W, sobre columnas de concreto o metálicas."),
-        ("¿Necesito ETABS?", "No. NavesALF tiene su propio análisis; los modelos para ETABS, SAP2000 e IFC son para revisar o seguir trabajando."),
+        ("¿Necesito ETABS?", "No. NavesALF tiene su propio análisis; los modelos para ETABS e IFC son para revisar o seguir trabajando."),
         ("¿Qué incluye la versión gratuita?", "Todo el cálculo en pantalla. Con la licencia, que es por computadora, la memoria, el Excel y "
          "los planos salen sin la marca «VERSIÓN DE EVALUACIÓN»."),
         ("¿Quién firma la memoria?", "El ingeniero civil colegiado responsable. NavesALF es una herramienta de cálculo."),
@@ -124,9 +123,9 @@ def pagina(g):
         "faq": faq_items,
         "dl_titulo": "Descarga NavesALF",
         "dl_texto": "Instalador para Windows 10 y 11 de 64 bits. Trae el ejemplo de la losa deportiva de Chota.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_NavesALF_1.0.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_NavesALF_1.3.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
         "plataforma": "Windows 10 / 11",
-        "tm": "ETABS y SAP2000 son marcas de Computers and Structures, Inc. Revit es marca de Autodesk, Inc. NavesALF es un desarrollo "
+        "tm": "ETABS es marca de Computers and Structures, Inc. Revit es marca de Autodesk, Inc. NavesALF es un desarrollo "
               "independiente de ALF_BIM y no está afiliado a ellas.",
         "jsonld": jsonld,
     }

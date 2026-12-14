@@ -59,3 +59,26 @@ Todo está en un solo archivo: `_src/config.json`. Después se ejecuta `python3 
 - Barra superior, pie y `<head>` comunes: `_src/chrome.py`; `build.py` los vuelve a poner en todas las páginas en cada ejecución (bloques `<!--ALF:gh-->`, `<!--ALF:gf-->`, `<!--ALF:head-->`).
 - La pausa terminó el 15-nov-2026: todas las páginas tienen el diseño nuevo (las cuatro hechas a mano se pasaron con `python3 _src/migrar_diseno.py --productos`).
 - `build.py` todavía sabe armar páginas «Próximamente» (estado `proximamente`) por si hace falta pausar un programa.
+
+## Rama «lanzamiento-programas-nuevos» (8-dic-2026, sin publicar)
+
+- 16 programas nuevos con su página (`_src/paginas/<id>.py`), imágenes, ícono y PDF: AlbanileriaALF, CimentacionesALF,
+  ConexionesALF, MurosContencionALF, LosaceroALF, TallerALF, EscalerasALF, PilotesALF, KitPlanBIM, CoordinacionMEPALF,
+  ReservoriosALF, AlcantarilladoALF, IncendioALF, FotovoltaicoALF, TopografiaALF y CanalesALF. Total: 46 programas.
+- Instaladores de todos con la versión de la recompilación general del 7-dic (1.1.x y otras), con `en_release: false`
+  hasta subirlos a la release «descargas» y correr `verificar_release.py --guardar`.
+- Precios de `PRECIOS_2026-12-07.md`: nivel «diseno» (S/ 20 · S/ 99 por 6 meses · S/ 149) para 17 programas.
+- Ventas en línea (`ventas_en_linea` en `config.json`): página de compra en `ventas/` (sin enlaces, noindex, fuera del
+  sitemap y bloqueada en robots.txt) y `assets/chat-widget.js`. Apagadas: con `"chat": true`, `build.py` pone el chat en
+  todas las páginas. Encender solo después del paso 9 de `30_VENTAS_AUTOMATICAS/12_PUBLICAR/PASO_A_PASO_PUBLICAR.txt`.
+- Decisiones de precio del 7-dic-2026: HidrologiaVialALF y PavimentosALF al nivel Diseño; S10aExcelALF sigue como
+  calculadora; Pack Obra S/ 349, Pack Estructuras S/ 449 y Pack Vías S/ 299; licencia «Entidad» de KitPlanBIM y
+  CheckerALF a S/ 999 al año hasta 10 equipos (`precio → institucional`; `build.py` agrega el plan con «Cotizar»).
+- CuadernoVozALF fuera de la web y de ventas (`config.json → retirados`; página fuente y HTML en `_src/retirados/`).
+
+## Versiones vigentes (12-dic-2026, sin publicar)
+
+- `_lanzamiento_2026-11-24/herramientas/preparar_lanzamiento.py web` toma de VENTA los instaladores, manuales y normativas
+  vigentes, los pone en `config.json` y `tutoriales/`, y corre `build.py`. `... comprobar` revisa huellas y enlaces.
+- GitHub no acepta archivos de más de 100 MB: la muestra de TallerALF de 185 MB se cambió por la vigente (11 MB). Como la
+  vieja sigue en la historia de `lanzamiento-programas-nuevos`, lo que se sube es la rama `publicar-2026-12-12`.

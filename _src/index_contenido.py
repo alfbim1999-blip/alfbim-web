@@ -50,7 +50,7 @@ def construir(g):
         f = RAIZ / "img" / "iconos" / (pid + ".png")
         if f.exists():
             return '<img src="img/iconos/%s.png" width="%d" height="%d" alt="" loading="lazy">' % (pid, size, size)
-        ic = {"estructuras": "layers", "sanitarias": "drop", "electricas": "bolt", "obra": "cal"}[P[pid]["linea"]]
+        ic = {"estructuras": "layers", "sanitarias": "drop", "electricas": "bolt", "vias": "layers", "obra": "cal"}[P[pid]["linea"]]
         if P[pid]["tipo"] == "excel":
             ic = "table"
         return '<span class="ph">%s</span>' % svg(ic)
@@ -71,9 +71,9 @@ def construir(g):
              "maximademandaalf": "Máxima demanda", "plantilla-excel-iiee": "Excel IIEE", "presupuestoalf": "Presupuesto",
              "cronogramaalf": "Cronograma", "valorizacionesalf": "Valorizaciones", "plazosalf": "Plazos",
              "informemensualalf": "Informe mensual", "simulacion4dalf": "Simulación 4D",
-             "liquidacionalf": "Liquidación", "cuadernovozalf": "Cuaderno por voz", "s10aexcelalf": "S10 a Excel",
+             "liquidacionalf": "Liquidación", "s10aexcelalf": "S10 a Excel",
              "hidrologiavialalf": "Hidrología vial", "pavimentosalf": "Pavimentos", "navesalf": "Naves metálicas",
-             "desempenosismicoalf": "Desempeño sísmico", "aisladoresalf": "Aisladores sísmicos", "puentesalf": "Puentes"}
+             "desempenosismicoalf": "Desempeño sísmico", "aisladoresalf": "Aisladores sísmicos", "puentesalf": "Puentes", "albanileriaalf": "Albañilería", "cimentacionesalf": "Cimentaciones", "conexionesalf": "Conexiones de acero", "muroscontencionalf": "Muros de contención", "losaceroalf": "Losacero", "talleralf": "Planos de taller", "escalerasalf": "Escaleras", "pilotesalf": "Pilotes", "kitplanbim": "Plan BIM", "coordinacionmepalf": "Coordinación MEP", "reservoriosalf": "Reservorios", "alcantarilladoalf": "Alcantarillado", "incendioalf": "Agua contra incendio", "fotovoltaicoalf": "Fotovoltaico", "topografiaalf": "Topografía", "canalesalf": "Canales de riego", "drenajepluvialalf": "Drenaje pluvial", "checklistexpedientealf": "Checklist de expediente", "defensasriberenasalf": "Defensas ribereñas", "taludesalf": "Taludes", "gasnaturalalf": "Gas natural y GLP"}
     filas = []
     for ln in CFG["lineas"]:
         ids = [k for k, p in P.items() if p["linea"] == ln["id"]]
@@ -134,7 +134,10 @@ def construir(g):
              "%s al año" % soles(es["anual"])),
         plan("Calculadoras", "calculadora", "Cálculo de instalaciones con su memoria.", "Versión gratuita con marca de agua",
              "%s al año" % soles(ca["anual"])),
-    ])
+    ] + ([plan("Diseño y especialidades", "diseno", "Diseño estructural, hidráulico, eléctrico y vial con su memoria.",
+               "Versión gratuita con marca de agua",
+               "%s por 6 meses · %s al año" % (soles(PL["diseno"]["m6"]), soles(PL["diseno"]["anual"])))]
+         if "diseno" in PL and lista("diseno") else []))
     precios = f"""<section class="block pricing" id="precios">
   <div class="wrap">
     <div class="sec-head">

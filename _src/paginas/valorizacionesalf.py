@@ -79,7 +79,7 @@ def pagina(g):
         + '<p class="fine">La penalidad por mora del mismo informe (S/ 149,961.14) también sale igual. El tope por atraso con '
           'recorte se validó con la liquidación de PRONIED (Sullana) y con una obra del GORE Ica. '
           'El detalle está en <a href="tutoriales/Validacion_ValorizacionesALF_1.0.pdf" target="_blank" rel="noopener">Validación con '
-          'expedientes reales (PDF)</a> y los criterios en <a href="tutoriales/Normativa_ValorizacionesALF_1.0.pdf" target="_blank" '
+          'expedientes reales (PDF)</a> y los criterios en <a href="tutoriales/Normativa_ValorizacionesALF_1.5.pdf" target="_blank" '
           'rel="noopener">Normativa y criterios de cálculo (PDF)</a>.</p>',
         "validacion")
 
@@ -146,7 +146,7 @@ def pagina(g):
         "dl_titulo": "Descarga ValorizacionesALF gratis",
         "dl_texto": "Instalador para Windows 10 y 11; no necesita Python ni permisos de administrador. Trae la obra de ejemplo y casos reales "
                     "(FONDEPES, PRONIED, GORE Ica y GORE Tumbes) para comparar.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_ValorizacionesALF_1.0.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_ValorizacionesALF_1.5.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
         "plataforma": "Windows 10 / 11",
         "tm": "S10 es marca de S10 Costos y Presupuestos. Excel es marca de Microsoft. ValorizacionesALF es un desarrollo independiente de ALF_BIM "
               "y no está afiliado a ellas ni a las Entidades citadas.",

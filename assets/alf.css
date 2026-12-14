@@ -17,7 +17,8 @@
   --on-dark:#fff;
   --on-dark-muted:rgba(255,255,255,.72);
   --accent:#2F7DF6;      /* azul ALF: solo para acciones */
-  --accent-ink:#1A5CCF;
+  --accent-ink:#1A5CCF;  /* fondo de los botones con texto blanco (5.9:1) y texto azul */
+  --accent-deep:#14469E; /* botones al pasar el mouse */
   --accent-soft:#E6EFFE;
   --ok:#1E7F52;
   --f:"Archivo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
@@ -57,8 +58,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 /* ---------- botones ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:48px;padding:.7rem 1.35rem;border-radius:var(--r-sm);border:1.5px solid transparent;
   font:600 1rem/1.1 var(--f);text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
-.btn-primary{background:var(--accent);color:#fff}
-.btn-primary:hover{background:var(--accent-ink)}
+.btn-primary{background:var(--accent-ink);color:#fff}   /* texto blanco sobre #1A5CCF: 5.9:1 (WCAG AA); el #2F7DF6 daba 3.9:1 */
+.btn-primary:hover{background:var(--accent-deep)}
 .btn-ghost{background:var(--paper);color:var(--ink);border-color:var(--line)}
 .btn-ghost:hover{border-color:var(--ink)}
 .btn .ic{display:inline-grid;place-items:center;width:1.1rem;height:1.1rem}
@@ -67,8 +68,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 /* sobre fondo negro */
 .dark .btn-ghost,.hero .btn-ghost,.endcta .btn-ghost,.pbar .btn-ghost,.gh .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.75)}
 .dark .btn-ghost:hover,.hero .btn-ghost:hover,.endcta .btn-ghost:hover,.pbar .btn-ghost:hover,.gh .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
-.endcta .btn:not(.btn-ghost):not(.btn-primary){background:var(--accent);color:#fff}
-.endcta .btn:not(.btn-ghost):not(.btn-primary):hover{background:var(--accent-ink)}
+.endcta .btn:not(.btn-ghost):not(.btn-primary){background:var(--accent-ink);color:#fff}
+.endcta .btn:not(.btn-ghost):not(.btn-primary):hover{background:var(--accent-deep)}
 .cta{display:flex;flex-wrap:wrap;gap:.75rem}
 
 /* ---------- barra global ---------- */
@@ -492,7 +493,7 @@ a.ccard:hover{border-color:var(--ink)}
 @media (max-width:520px){.gf-top{grid-template-columns:minmax(0,1fr)}}
 .gf .brand{color:#fff}
 .gf-about p{margin-top:1rem;max-width:36ch}
-.gf h4{color:#fff;font-size:1rem;font-weight:700;margin-bottom:.9rem}
+.gf h4,.gf h2.gf-h{color:#fff;font-size:1rem;font-weight:700;letter-spacing:-.018em;margin-bottom:.9rem}
 .gf ul{list-style:none;display:grid;gap:.55rem}
 .gf a{color:var(--on-dark-muted);text-decoration:none}
 .gf a:hover{color:#fff;text-decoration:underline}
@@ -527,7 +528,7 @@ a.ccard:hover{border-color:var(--ink)}
 .legal-page input:not([type=radio]):not([type=checkbox]),.legal-page textarea,.legal-page select{border:1.5px solid var(--line);border-radius:var(--r-sm);padding:.7rem .85rem;font:inherit;font-weight:400;min-height:46px}
 .legal-page textarea{min-height:120px}
 .legal-page .hp{position:absolute;left:-9999px}
-.legal-page .btn{align-self:flex-start;background:var(--accent);color:#fff}
+.legal-page .btn{align-self:flex-start;background:var(--accent-ink);color:#fff}
 .legal-page .card{background:transparent;border:0;padding:0}
 .hp-check li{grid-template-columns:auto minmax(0,1fr)}
 .hp-check li::before{content:"";width:.8rem;height:.6rem;background:var(--accent);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 9'%3E%3Cpath d='M1 4.5 4.5 8 11 1' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 9'%3E%3Cpath d='M1 4.5 4.5 8 11 1' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E") center/contain no-repeat}
@@ -589,3 +590,14 @@ h1,h2,h3,h4{overflow-wrap:break-word}
 .app .ph svg{width:20px;height:20px}
 .app span{font-size:.72rem;line-height:1.2;color:var(--muted)}
 @media (max-width:520px){.apps-row{grid-template-columns:minmax(0,1fr)}.apps-head{flex-direction:row;align-items:center}.apps-head svg{width:24px;height:24px}}
+/* portada con 46 programas (8-dic-2026): tarjeta más ancha y compacta */
+@media (min-width:1000px){.home-hero .home-grid{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);align-items:start}.home-hero .home-grid>div:first-child{padding-top:2.5rem}}
+.apps-row{grid-template-columns:minmax(0,7.2rem) minmax(0,1fr);gap:.8rem;padding:.65rem 0}
+.apps{grid-template-columns:repeat(auto-fill,minmax(4.4rem,1fr));gap:.25rem .3rem}
+.app{padding:.3rem .15rem;gap:.25rem}
+.app img,.app .ph{width:34px;height:34px;border-radius:8px}
+@media (max-width:520px){.apps-row{grid-template-columns:minmax(0,1fr)}}
+/* precios con plan Entidad (4 planes, 7-dic-2026) */
+@media (min-width:1101px){.plans.plans-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:981px) and (max-width:1100px){.plans.plans-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.plan .btn+.btn{margin-top:.5rem}

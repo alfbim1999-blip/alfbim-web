@@ -77,7 +77,7 @@ def pagina(g):
 
     faq_items = [
         ("¿Qué norma usa?", "El Manual de Carreteras: Suelos, Geología, Geotecnia y Pavimentos del MTC, AASHTO 93 y la Norma CE.010 "
-         "para vías urbanas. Los criterios están en el documento <a href=\"tutoriales/Normativa_PavimentosALF_1.0.pdf\" "
+         "para vías urbanas. Los criterios están en el documento <a href=\"tutoriales/Normativa_PavimentosALF_1.1.pdf\" "
          "target=\"_blank\" rel=\"noopener\">Normativa (PDF)</a>."),
         ("¿Sirve para vías urbanas?", "Sí, con la Norma CE.010, incluidos el pavimento rígido con juntas y los adoquines."),
         ("¿Necesito HidrologiaVialALF?", "No. Si lo tienes, PavimentosALF toma su eje, su perfil y sus cunetas."),
@@ -124,7 +124,7 @@ def pagina(g):
         "faq": faq_items,
         "dl_titulo": "Descarga PavimentosALF",
         "dl_texto": "Instalador para Windows 10 y 11 de 64 bits. Trae el ejemplo del camino vecinal de Chota.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_PavimentosALF_1.0.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_PavimentosALF_1.1.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
         "plataforma": "Windows 10 / 11",
         "tm": "Word y Excel son marcas de Microsoft. PavimentosALF es un desarrollo independiente de ALF_BIM y no está afiliado a ella.",
         "jsonld": jsonld,

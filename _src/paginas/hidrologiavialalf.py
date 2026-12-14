@@ -77,7 +77,7 @@ def pagina(g):
 
     faq_items = [
         ("¿Qué norma usa?", "El Manual de Hidrología, Hidráulica y Drenaje del MTC. Cada criterio está con su referencia en el documento "
-         "<a href=\"tutoriales/Normativa_HidrologiaVialALF_1.1.pdf\" target=\"_blank\" rel=\"noopener\">Normativa (PDF)</a>."),
+         "<a href=\"tutoriales/Normativa_HidrologiaVialALF_1.3.pdf\" target=\"_blank\" rel=\"noopener\">Normativa (PDF)</a>."),
         ("¿De dónde saca la lluvia?", "De la serie de precipitación máxima en 24 horas del SENAMHI que tú importas (Excel o CSV)."),
         ("¿Necesito ArcGIS o Civil 3D?", "No. La delimitación de cuencas se hace dentro del programa con el modelo de elevación."),
         ("¿Se enlaza con otros programas?", "Sí: los metrados van a PresupuestoALF y el eje, el perfil y las cunetas a PavimentosALF."),
@@ -124,7 +124,7 @@ def pagina(g):
         "faq": faq_items,
         "dl_titulo": "Descarga HidrologiaVialALF",
         "dl_texto": "Instalador para Windows 10 y 11 de 64 bits. Trae el ejemplo del camino vecinal de Chota.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_HidrologiaVialALF_1.1.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_HidrologiaVialALF_1.3.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
         "plataforma": "Windows 10 / 11",
         "tm": "HEC-HMS es software del U.S. Army Corps of Engineers; HY-8 es de la FHWA. Word y Excel son marcas de Microsoft. "
               "HidrologiaVialALF es un desarrollo independiente de ALF_BIM y no está afiliado a ellos.",

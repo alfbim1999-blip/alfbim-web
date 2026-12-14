@@ -1,0 +1,42 @@
+/* Páginas de compra de ALF_BIM. Misma paleta que la web (negro, blanco, piedra; azul ALF solo para acciones). */
+:root{--ink:#000;--paper:#fff;--stone:#F2F2EC;--line:#D9D9D0;--muted:#5C5C54;--accent:#2F7DF6;--accent-ink:#1A5CCF;--accent-soft:#E6EFFE;--ok:#1E7F52;--mal:#9b2226}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Times New Roman",Times,serif;font-size:18px;line-height:1.5;color:var(--ink);background:var(--stone)}
+a{color:var(--accent-ink)}
+.barra{background:var(--ink);padding:14px 20px}
+.marca{color:#fff;text-decoration:none;font-size:22px;letter-spacing:1px}
+.compra{max-width:720px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:32px;font-weight:normal;margin:10px 0 18px}
+h2{font-size:21px;font-weight:normal;border-bottom:1px solid var(--ink);padding-bottom:4px;margin:0 0 14px}
+section{background:var(--paper);border:1px solid var(--line);padding:18px 18px 20px;margin:0 0 16px}
+label{display:block;margin:14px 0 4px}
+input,select,button{font-family:inherit;font-size:18px}
+input:not([type=checkbox]):not([type=file]),select{width:100%;padding:9px 10px;border:1px solid #9a9a90;background:#fff}
+input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+#equipo,#equipo2{font-family:"Courier New",monospace;letter-spacing:1px;text-transform:uppercase}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:var(--muted)}
+.check input{margin-top:5px;width:18px;height:18px;flex:none}
+.planes{border:0;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.planes legend{padding:0;margin-bottom:6px}
+.plan{border:1px solid var(--line);padding:12px;cursor:pointer;display:block;margin:0}
+.plan input{margin-right:6px}
+.plan:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.plan b{display:block;font-size:22px;font-weight:normal}
+.precio{font-size:20px;margin:12px 0 0}
+.precio s{color:var(--muted)}
+.donde{background:var(--stone);padding:12px 14px;border-left:4px solid var(--ink)}
+.nota{color:var(--muted);font-size:15px;margin:8px 0 0}
+.error,.error-campo{color:var(--mal)}
+.error{background:#fbeaea;border:1px solid var(--mal);padding:12px 14px;margin:0 0 16px}
+.error-campo{font-size:15px;min-height:1em;margin:6px 0 0}
+.pestanas{display:flex;gap:0;margin-bottom:14px;border:1px solid var(--ink)}
+.pestanas button{flex:1;background:#fff;border:0;padding:10px;cursor:pointer}
+.pestanas button[aria-selected=true]{background:var(--ink);color:#fff}
+.boton{background:var(--accent-ink);color:#fff;border:0;padding:13px 26px;cursor:pointer;margin-top:14px}
+.boton:hover{background:#134A9F}
+.boton[disabled]{opacity:.6;cursor:wait}
+.datos-pago{background:var(--stone);padding:12px 14px;line-height:1.7}
+.ayuda{background:transparent;border:0;padding:4px 18px;font-size:16px}
+.estado{font-size:21px}
+.ok{color:var(--ok)}
+@media (max-width:520px){body{font-size:17px}h1{font-size:27px}.pestanas{flex-direction:column}}

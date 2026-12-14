@@ -67,7 +67,7 @@ def pagina(g):
 
     faq_items = [
         ("¿Qué normas usa?", "La E.030-2026 (artículos 46 a 49), la E.070 para la albañilería, el NIST GCR 17-917-45 para las rótulas de concreto y FEMA 440 "
-         "para el punto de desempeño. Los criterios están en el documento <a href=\"tutoriales/Normativa_DesempenoSismicoALF_1.0.pdf\" target=\"_blank\" "
+         "para el punto de desempeño. Los criterios están en el documento <a href=\"tutoriales/Normativa_DesempenoSismicoALF_1.4.pdf\" target=\"_blank\" "
          "rel=\"noopener\">Normativa (PDF)</a>."),
         ("¿Reemplaza al análisis de la E.030?", "No. Es una evaluación complementaria (Art. 46.1). El diseño sigue siendo el de la E.030 con su análisis "
          "modal espectral."),
@@ -115,7 +115,7 @@ def pagina(g):
         "faq": faq_items,
         "dl_titulo": "Descarga DesempenoSismicoALF",
         "dl_texto": "Instalador para Windows 10 y 11 de 64 bits. Trae el ejemplo del edificio de 6 pisos.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_DesempenoSismicoALF_1.0.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_DesempenoSismicoALF_1.4.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
         "plataforma": "Windows 10 / 11",
         "tm": "ETABS es marca de Computers and Structures, Inc. DesempenoSismicoALF es un desarrollo independiente de ALF_BIM y no está afiliado a ella.",
         "jsonld": jsonld,

@@ -1,4 +1,4 @@
-"""Página de EtabsRevitALF (ALF-22). Fuentes: Manual_EtabsRevitALF_1.0.pdf, VENTA/17_EtabsRevitALF/LEEME.txt,
+"""Página de EtabsRevitALF (ALF-22). Fuentes: Manual_EtabsRevitALF_1.5.pdf, VENTA/17_EtabsRevitALF/LEEME.txt,
 claude/ALF-22_EtabsRevitALF_estado.md."""
 import json
 

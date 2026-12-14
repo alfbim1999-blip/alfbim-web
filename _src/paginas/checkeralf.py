@@ -69,7 +69,7 @@ def pagina(g):
         ("¿Puedo usar el EIR de mi Entidad?", "Sí. El perfil del proyecto fija los códigos, los parámetros obligatorios, el sistema de clasificación y la meta de aprobación. El conjunto de reglas se edita en Excel."),
         ("¿Revisa archivos IFC?", "Sí, con CheckerALF IFC y sin Revit. Lo que un IFC no trae (vínculos, subproyectos, advertencias de Revit) queda como «No aplica» y no resta puntaje."),
         ("¿Qué es el BCF?", "El formato abierto de incidencias de buildingSMART. CheckerALF guarda cada observación con su elemento marcado, para abrirla en Navisworks, BIMcollab, Solibri o el CDE de la Entidad."),
-        ("¿Hay licencia para Entidades?", "Sí, la licencia institucional de 12 meses. La misma clave sirve para Revit y para CheckerALF IFC en la misma computadora."),
+        ("¿Hay licencia para Entidades?", "Sí, la licencia institucional: S/ 999 al año por Entidad, hasta 10 equipos; para más equipos, cotiza por WhatsApp. La misma clave sirve para Revit y para CheckerALF IFC en la misma computadora."),
         ("¿Cómo funciona la prueba gratis?", "En el botón «Licencia» escribes tu correo y pulsas «Enviarme el código». Con el código de 6 dígitos se activan 14 días con todas las funciones. Hay una prueba por persona y por PC."),
         ("¿Reemplaza la revisión del especialista?", "No. Revisa lo que se puede comprobar en el modelo; el coordinador BIM y la Entidad dan la conformidad."),
     ]

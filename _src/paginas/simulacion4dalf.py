@@ -1,4 +1,4 @@
-"""Página de Simulacion4DALF (ALF-23). Fuentes: Manual_Simulacion4DALF_1.1.pdf, VENTA/19_Simulacion4DALF/LEEME.txt,
+"""Página de Simulacion4DALF (ALF-23). Fuentes: Manual_Simulacion4DALF_1.4.pdf, VENTA/19_Simulacion4DALF/LEEME.txt,
 claude/ALF-23_Simulacion4DALF_estado.md."""
 import json
 

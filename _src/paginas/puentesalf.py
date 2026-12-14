@@ -37,7 +37,7 @@ def pagina(g):
             ("SALIDAS", "Memoria, Excel y planos", "En Times New Roman, sin rutas de la PC.",
              ["Memoria en Word y PDF",
               "Planos DXF: planta, elevación, sección, armados y estribo",
-              "Metrados para PresupuestoALF y modelo de SAP2000"]),
+              "Metrados para PresupuestoALF"]),
         ], cls="outs outs-3"),
         "funciones", first=True)
 
@@ -60,19 +60,19 @@ def pagina(g):
             ("Geometría", "Tipo de puente, luces, calzada, veredas, barreras y vigas."),
             ("Sitio y cargas", "Región, sismo, suelo y nivel de aguas."),
             ("Apoyos y subestructura", "Apoyos de elastómero, estribos y pilares."),
-            ("Calcula y exporta", "Memoria, Excel, planos DXF, metrados y SAP2000."),
+            ("Calcula y exporta", "Memoria, Excel, planos DXF y metrados."),
         ]),
         "")
 
     faq_items = [
         ("¿Qué norma usa?", "El Manual de Puentes del MTC (2018), basado en AASHTO LRFD. Los criterios están en el documento "
-         "<a href=\"tutoriales/Normativa_PuentesALF_1.0.pdf\" target=\"_blank\" rel=\"noopener\">Normativa (PDF)</a>."),
+         "<a href=\"tutoriales/Normativa_PuentesALF_1.3.pdf\" target=\"_blank\" rel=\"noopener\">Normativa (PDF)</a>."),
         ("¿Qué puentes cubre?", "Puente losa y puente de vigas T de concreto armado con losa, de uno o varios tramos. Los puentes presforzados quedan para una "
          "versión futura."),
         ("¿Qué límites tiene?", "La colisión sobre la barrera vale solo con los datos reales de la barrera. En el pilar faltan Resistencia III/V, el corte del "
          "fuste y el confinamiento. Los pernos de anclaje sísmico de los apoyos no se diseñan: la memoria dice «NO VERIFICADO» si hacen falta."),
         ("¿Calcula la socavación?", "No. El nivel de aguas y la socavación se ingresan como datos; puedes sacarlos con HidrologiaVialALF."),
-        ("¿Necesito SAP2000?", "No. PuentesALF tiene su propio análisis; el modelo de SAP2000 es para revisar."),
+        ("¿Necesito otro programa de análisis?", "No. PuentesALF tiene su propio análisis."),
         ("¿Quién firma la memoria?", "El ingeniero civil colegiado responsable. PuentesALF es una herramienta de cálculo."),
     ]
 
@@ -113,7 +113,7 @@ def pagina(g):
         "faq": faq_items,
         "dl_titulo": "Descarga PuentesALF",
         "dl_texto": "Instalador para Windows 10 y 11 de 64 bits. Trae los tres puentes de ejemplo.",
-        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_PuentesALF_1.0.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
+        "dl_extra": '<a class="btn btn-ghost" href="tutoriales/Normativa_PuentesALF_1.3.pdf" target="_blank" rel="noopener">Normativa (PDF)</a>',
         "plataforma": "Windows 10 / 11",
         "tm": "SAP2000 es marca de Computers and Structures, Inc. PuentesALF es un desarrollo independiente de ALF_BIM y no está afiliado a ella.",
         "jsonld": jsonld,

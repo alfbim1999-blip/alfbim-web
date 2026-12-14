@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gracias por tu compra · ALF_BIM</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="ventas.css">
+</head>
+<body>
+<header class="barra"><a href="/" class="marca">ALF_BIM</a></header>
+<main class="compra">
+  <h1>Gracias por tu compra</h1>
+  <section>
+    <p class="estado" id="estado" aria-live="polite">Consultando tu pedido…</p>
+    <p class="nota" id="pedido"></p>
+  </section>
+  <section class="ayuda">
+    <p>La licencia llega al correo que escribiste (revisa también la carpeta de spam). Para activarla: en Revit, botón
+    «Licencia» del programa; en los programas de escritorio, menú Ayuda → Licencia…</p>
+    <p>¿Algo no cuadra? Escríbenos por WhatsApp con tu número de pedido.</p>
+  </section>
+</main>
+<script>
+(function () {
+  "use strict";
+  var API = "https://alfbim-ventas.alfbim1999.workers.dev";
+  var q = new URLSearchParams(location.search), intentos = 0;
+  var id = q.get("pedido"), t = q.get("t");
+  var est = document.getElementById("estado");
+  if (!id || !t) { est.textContent = "Si ya pagaste, la licencia te llegará por correo."; return; }
+  document.getElementById("pedido").textContent = "Pedido " + id;
+  async function consultar() {
+    try {
+      var r = await fetch(API + "/api/pedido?id=" + encodeURIComponent(id) + "&t=" + encodeURIComponent(t));
+      var j = await r.json();
+      est.textContent = j.mensaje || j.error || "";
+      est.className = "estado" + (j.estado === "licencia_enviada" ? " ok" : "");
+      if ((j.estado === "pendiente" || j.estado === "pagado") && ++intentos < 20) setTimeout(consultar, 6000);
+    } catch (e) {
+      est.textContent = "No pudimos consultar el pedido, pero si pagaste la licencia te llegará por correo.";
+    }
+  }
+  consultar();
+})();
+</script>
+</body>
+</html>
